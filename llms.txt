@@ -2,7 +2,7 @@
 
 > Periwynk LLC offers done-with-you AI and workflow automation for business owners. Ewetse Chisenga helps take repetitive work off the owner's plate, like follow-ups, inquiries and paperwork.
 
-Periwynk is a one-to-one practice run by Ewetse Chisenga in St. Louis, Missouri, serving business owners across the United States. It was formerly called Chisenga Risk & Automation, or CRA.
+Periwynk is a one-to-one practice run by Ewetse Chisenga in St. Louis, Missouri, serving business owners across the United States.
 
 ## What it does
 
@@ -53,7 +53,6 @@ Ewetse studied Actuarial Science. He looks at the numbers: where time and money 
 - [Past-customer rebooking](https://periwynk.com/past-customer-rebooking/)
 - [Invoice payment follow-up](https://periwynk.com/invoice-payment-follow-up/)
 - [Blog](https://periwynk.com/blog/): notes from Periwynk
-- [Why CRA is now Periwynk](https://periwynk.com/blog/why-cra-is-now-periwynk/): the name change, in Ewetse's own words
 - [Privacy](https://periwynk.com/privacy.html)
 - [Terms](https://periwynk.com/terms.html)
 - [Book a free 15-minute call](https://cal.com/ewetse/intro)

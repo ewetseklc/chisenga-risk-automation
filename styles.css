@@ -406,16 +406,16 @@ textarea {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  min-height: 78vh;
+  min-height: 0;
   display: flex;
   align-items: center;
-  padding: 7.5rem 0 4.5rem;
+  padding: 5.75rem 0 2.15rem;
 }
 
 .hero-inner {
   position: relative;
   z-index: 1;
-  min-height: clamp(24rem, 48vw, 36rem);
+  min-height: 0;
   display: flex;
   align-items: center;
 }
@@ -480,8 +480,12 @@ textarea {
 
 /* Sections */
 .section {
-  padding: 4.5rem 0;
+  padding: 1.85rem 0;
   border-top: 1px solid var(--line);
+}
+
+.section-compact {
+  padding: 1.7rem 0;
 }
 
 .section p {
@@ -505,9 +509,13 @@ textarea {
 .fit-list {
   list-style: none;
   display: grid;
-  gap: 0.9rem;
-  margin-top: 1.5rem;
+  gap: 0.7rem;
+  margin-top: 0.85rem;
   max-width: 70ch;
+}
+
+.call-faq .faq {
+  margin-top: 0.85rem;
 }
 
 .fit-list li {
@@ -531,7 +539,7 @@ textarea {
 .cta-band {
   background: var(--graphite);
   color: var(--on-dark);
-  padding: 4.5rem 0;
+  padding: 2.15rem 0;
   text-align: center;
 }
 
@@ -553,7 +561,7 @@ textarea {
 
 .footer {
   border-top: 1px solid var(--line);
-  padding: 2rem 0 5.5rem;
+  padding: 1.35rem 0 5.5rem;
   font-size: 0.85rem;
   color: var(--muted);
 }
@@ -615,8 +623,8 @@ textarea {
 /* Estimator */
 .estimator {
   display: grid;
-  gap: 1.5rem;
-  margin-top: 1.75rem;
+  gap: 1.1rem;
+  margin-top: 1.15rem;
 }
 
 .task-list {
@@ -634,7 +642,7 @@ textarea {
   background: var(--bg-module);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 0.9rem 1rem;
+  padding: 0.7rem 0.85rem;
 }
 
 .task-head {
@@ -784,7 +792,7 @@ textarea {
 
 /* Tabs and walkthroughs */
 .tabs {
-  margin-top: 1.5rem;
+  margin-top: 1rem;
 }
 
 .tablist {
@@ -817,7 +825,7 @@ textarea {
   background: var(--bg-module);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 1.2rem 1.15rem 1.3rem;
+  padding: 1rem 1.05rem 1.05rem;
 }
 
 .mode-toggle {
@@ -1273,8 +1281,8 @@ textarea {
   }
 
   .fit-list {
-    grid-template-columns: 1fr 1fr;
-    gap: 1.1rem 2rem;
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
     max-width: none;
   }
 
@@ -1303,8 +1311,13 @@ textarea {
 
 @media (max-width: 767px) {
   .hero {
-    min-height: auto;
-    padding: 6.25rem 0 3.25rem;
+    min-height: 0;
+    padding: 5.15rem 0 1.5rem;
+    align-items: flex-start;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.85rem, 8.4vw, 2.35rem);
   }
 
   .hero-inner {
@@ -1323,8 +1336,9 @@ textarea {
   }
 
   .section,
+  .section-compact,
   .cta-band {
-    padding: 3.25rem 0;
+    padding: 2rem 0;
   }
 
   body {

@@ -4,7 +4,7 @@ This file restates the public website in plain language for people and for assis
 
 ## Who
 
-Periwynk LLC is run by Ewetse Chisenga, based in St. Louis, Missouri, serving business owners across the United States. The work is one to one. The business was formerly called Chisenga Risk & Automation, or CRA. Ewetse studied Actuarial Science. His background in actuarial science and data analysis is used to look at where time and money are being lost, work from the evidence, and measure the difference. That background brings care and rigor to the work.
+Periwynk LLC is run by Ewetse Chisenga, based in St. Louis, Missouri, serving business owners across the United States. The work is one to one. Ewetse studied Actuarial Science. His background in actuarial science and data analysis is used to look at where time and money are being lost, work from the evidence, and measure the difference. That background brings care and rigor to the work.
 
 LinkedIn: https://www.linkedin.com/in/ewetsechisenga/
 
@@ -50,12 +50,6 @@ These pages describe the kind of system Ewetse sets up. They are not client case
 
 The homepage also has clickable before-and-after walkthroughs of those four workflows.
 
-## The name
-
-The business is now called Periwynk LLC, with a flower mark on the site. Ewetse chose the name because he likes the colour and the flower. The periwinkle flower symbolises friendships new and everlasting, and the idea behind the business is building a community of trust. He would have gone for Periwinkle as the name, but the domain costs a fortune; Periwynk is the name he uses. The full account is in his own words at https://periwynk.com/blog/why-cra-is-now-periwynk/.
-
-If you knew the business as CRA, there is nothing you need to do. Same person, same way of working, new name.
-
 ## Contact and pages
 
 There is no public email address on the website. Contact is through a free 15-minute call or LinkedIn.
@@ -67,7 +61,6 @@ There is no public email address on the website. Contact is through a free 15-mi
 - Past-customer rebooking: https://periwynk.com/past-customer-rebooking/
 - Invoice payment follow-up: https://periwynk.com/invoice-payment-follow-up/
 - Blog: https://periwynk.com/blog/
-- Why CRA is now Periwynk: https://periwynk.com/blog/why-cra-is-now-periwynk/
 - Privacy: https://periwynk.com/privacy.html
 - Terms: https://periwynk.com/terms.html
 - Book a free 15-minute call: https://cal.com/ewetse/intro

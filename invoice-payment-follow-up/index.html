@@ -41,6 +41,59 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://periwynk.com/#organization",
+      "name": "Periwynk LLC",
+      "url": "https://periwynk.com/",
+      "logo": "https://periwynk.com/icon-512.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-blue-1200.png",
+      "founder": { "@id": "https://periwynk.com/#ewetse" },
+      "sameAs": ["https://www.linkedin.com/in/ewetsechisenga/"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "St. Louis",
+        "addressRegion": "MO",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://periwynk.com/#ewetse",
+      "name": "Ewetse Chisenga",
+      "url": "https://www.linkedin.com/in/ewetsechisenga/",
+      "sameAs": ["https://www.linkedin.com/in/ewetsechisenga/"],
+      "jobTitle": "Founder",
+      "worksFor": { "@id": "https://periwynk.com/#organization" }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://periwynk.com/#business",
+      "name": "Periwynk LLC",
+      "url": "https://periwynk.com/",
+      "logo": "https://periwynk.com/icon-512.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-blue-1200.png",
+      "description": "Done-with-you AI and workflow automation for business owners. Help with follow-ups, inquiries and paperwork.",
+      "founder": { "@id": "https://periwynk.com/#ewetse" },
+      "areaServed": "United States",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "St. Louis",
+        "addressRegion": "MO",
+        "addressCountry": "US"
+      },
+      "sameAs": ["https://www.linkedin.com/in/ewetsechisenga/"],
+      "parentOrganization": { "@id": "https://periwynk.com/#organization" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://periwynk.com/#website",
+      "name": "Periwynk",
+      "url": "https://periwynk.com/",
+      "inLanguage": "en-US",
+      "publisher": { "@id": "https://periwynk.com/#organization" },
+      "description": "Done-with-you AI and workflow automation for business owners. I help take repetitive work off your plate, like follow-ups, inquiries and paperwork."
+    },
+    {
       "@type": "WebPage",
       "@id": "https://periwynk.com/invoice-payment-follow-up/#webpage",
       "url": "https://periwynk.com/invoice-payment-follow-up/",
@@ -148,7 +201,7 @@
         </nav>
         <p class="label">INVOICE FOLLOW-UP</p>
         <h1>Invoice follow-up automation, set up with you</h1>
-        <p class="lead">Unpaid invoices often wait until the evening, when the chasing feels awkward. I set up polite, timely payment reminders with you, so follow-up happens on time and you can keep your attention on the work.</p>
+        <p class="lead">Invoice follow-up automation means unpaid invoices get a polite reminder on time, without you spending the evening chasing them. I set this up with you, and you stay in charge of any conversation that needs a person.</p>
         <p class="notice">This page describes the kind of system I set up. It is not a client case study.</p>
         <div class="btn-row">
           <a href="https://cal.com/ewetse/intro" class="btn" target="_blank" rel="noopener noreferrer">Book a free 15-minute call</a>
@@ -287,7 +340,6 @@
       <div class="footer-brand">
         <p><strong>Periwynk LLC</strong></p>
         <p>Based in St. Louis, working with business owners nationwide.</p>
-        <p>formerly Chisenga Risk &amp; Automation</p>
       </div>
       <p class="footer-links">
         <a href="/approach/">Approach</a>
