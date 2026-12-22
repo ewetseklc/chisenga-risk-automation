@@ -1,6 +1,6 @@
 # Periwynk
 
-Website for **Periwynk LLC** (formerly Chisenga Risk & Automation), run by Ewetse Chisenga in St. Louis, Missouri. Ewetse helps owners of small service businesses spend less time on admin, working one to one and setting up the fixes with them.
+Website for **Periwynk LLC**, run by Ewetse Chisenga in St. Louis, Missouri. Ewetse offers done-with-you AI and workflow automation for business owners, working one to one and setting up the fixes with them.
 
 ## How the site works
 
@@ -11,6 +11,8 @@ Website for **Periwynk LLC** (formerly Chisenga Risk & Automation), run by Ewets
 ## Layout
 
 - `index.html` homepage; `privacy.html`, `terms.html` legal pages
+- Workflow pages: `quote-follow-up-automation/`, `missed-call-text-back/`, `past-customer-rebooking/`, `invoice-payment-follow-up/`
+- `approach/index.html` approach page
 - `blog/index.html` blog list, `blog/<slug>/index.html` posts, `blog/rss.xml` feed
 - `blog/_template.html` post template (GitHub Pages skips files starting with `_`, so it is never published)
 - `assets/brand/` Periwynk flower mark and wordmark; `assets/og/` social sharing image
