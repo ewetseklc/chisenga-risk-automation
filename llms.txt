@@ -1,12 +1,14 @@
 # Periwynk
 
-> Periwynk LLC helps owners of small service businesses spend less time on admin, like answering enquiries, chasing quotes and following up with customers.
+> Periwynk LLC offers done-with-you AI and workflow automation for business owners. Ewetse Chisenga helps take repetitive work off the owner's plate, like follow-ups, inquiries and paperwork.
 
-Periwynk is a one-to-one practice run by Ewetse Chisenga in St. Louis, Missouri. It was formerly called Chisenga Risk & Automation, or CRA.
+Periwynk is a one-to-one practice run by Ewetse Chisenga in St. Louis, Missouri, serving business owners across the United States. It was formerly called Chisenga Risk & Automation, or CRA.
 
 ## What it does
 
 Ewetse looks at how the work happens now, then sets up the fixes with the owner, starting with the tools and routines they already use. The aim is less time on admin, so there is more room for what matters.
+
+The website includes a busywork estimator and example workflow walkthroughs. Those examples show the kind of system Ewetse sets up. They are not client case studies.
 
 ## Who it is for
 
@@ -21,30 +23,35 @@ Most of the work happens over video calls, so it does not matter where the owner
 
 ## How it works
 
-The work is done with you, not only for you.
+The work is done with you.
 
-1. MAP. It starts with a free 15-minute call to find one thing eating up the week. If it looks useful, the next step is a paid mapping session. The owner shows what happens day to day, where things get held up, and what keeps landing back on their desk. Then a clear place to start is chosen.
+1. MAP. It starts with a free 15-minute call to find one thing eating up the week. The call is for learning about the business, not a sales pitch. If it looks useful, the next step is a paid mapping session. The owner shows what happens day to day, where things get held up, and what keeps landing back on their desk. Then a clear place to start is chosen.
 2. BUILD. Ewetse sets up the fixes with the owner, starting with the tools and routines they already use. He handles the technical side and explains each change clearly.
 3. EXTEND. After that, ongoing help is optional and month-to-month. He checks what is working, fixes what needs attention, and helps things keep up as the business changes.
 
 The first call is free. Prices for the mapping session and ongoing help are talked through on the call. They are not published on the website.
 
-## Examples
+## Workflows
 
-The website shows examples of the kind of thing Ewetse sets up, including systems he uses in his own business. They are not client case studies and should not be treated as client results:
+These pages describe the kind of system Ewetse sets up. They are not client case studies:
 
-- Reconnect with past customers: text messages and a booking link that remind past customers when it is time to book again.
-- Know who to follow up with: a system he uses to organise prospect lists and see which enquiries are worth following up.
-- Make the first conversation easier: an automated calling system he uses to ask the first questions and point promising enquiries to the right next step.
+- Quote follow-up: a polite check-in after a quote goes out, so quiet quotes do not depend on memory.
+- Missed-call text back and inquiry replies: a quick reply when a call is missed or a new inquiry comes in.
+- Past-customer rebooking: a gentle reminder when it is time for repeat work.
+- Invoice payment follow-up: polite, timely payment reminders.
 
 ## Background
 
-Ewetse studied Actuarial Science. He looks at the numbers: where time and money are being lost, and whether a change actually makes a difference.
+Ewetse studied Actuarial Science. He looks at the numbers: where time and money are being lost, and whether a change actually makes a difference. His background brings care and rigor to the work.
 
 ## Pages
 
-- [Home](https://periwynk.com/): overview, who it is for, and examples
+- [Home](https://periwynk.com/): overview, busywork estimator, and example workflows
 - [Approach](https://periwynk.com/approach/): MAP, BUILD and EXTEND, plus frequent questions
+- [Quote follow-up automation](https://periwynk.com/quote-follow-up-automation/)
+- [Missed-call text back](https://periwynk.com/missed-call-text-back/)
+- [Past-customer rebooking](https://periwynk.com/past-customer-rebooking/)
+- [Invoice payment follow-up](https://periwynk.com/invoice-payment-follow-up/)
 - [Blog](https://periwynk.com/blog/): notes from Periwynk
 - [Why CRA is now Periwynk](https://periwynk.com/blog/why-cra-is-now-periwynk/): the name change, in Ewetse's own words
 - [Privacy](https://periwynk.com/privacy.html)
