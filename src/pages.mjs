@@ -653,7 +653,7 @@ pages.push({
         <p class="lede">${CTA.line}</p>
         <div class="btn-row">
           ${bookingBtn()}
-          <a class="btn btn-glass" href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer">Message Ewetse on LinkedIn</a>
+          <a class="btn btn-glass" href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer">Message Periwynk on LinkedIn</a>
         </div>
       </div>
     </section>
@@ -952,7 +952,7 @@ pages.push({
         <h1>Privacy Policy</h1>
         <p>Periwynk LLC collects only the information you choose to share with us, for example when you book a call or message us directly. We use that information to reply to you and to run the work you asked for.</p>
         <p>We do not sell personal information. Analytics on this site may record anonymous usage data. If you want a record deleted or have a question about how we handle data, contact us through the <a class="text-link" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">booking page</a> or on LinkedIn.</p>
-        <p>Contact: message Ewetse on <a class="text-link" href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+        <p>Contact: message Periwynk on <a class="text-link" href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
       </div>
     </section>
   `,
@@ -978,7 +978,7 @@ pages.push({
         <h1>Terms of Service</h1>
         <p>Work with Periwynk LLC is scoped in writing for each engagement. Engagements operate month-to-month unless a different term is agreed in writing. Results depend on the process, data, and systems you provide.</p>
         <p>The website copy describes our approach and is not a guarantee of a specific financial outcome. If you have questions about a proposed engagement, raise them on the <a class="text-link" href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer">free 30-minute call</a> before any work begins.</p>
-        <p>Contact: message Ewetse on <a class="text-link" href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+        <p>Contact: message Periwynk on <a class="text-link" href="${SITE.linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
       </div>
     </section>
   `,

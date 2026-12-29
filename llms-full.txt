@@ -4,7 +4,7 @@ This file restates the public website in plain language. It does not add facts t
 
 ## Who
 
-Periwynk LLC is run by Ewetse Chisenga. The business is based in St. Louis, Missouri, and works with business owners across the United States. LinkedIn: https://www.linkedin.com/in/ewetsechisenga/
+Periwynk LLC is run by Ewetse Chisenga. The business is based in St. Louis, Missouri, and works with business owners across the United States. LinkedIn: https://www.linkedin.com/company/periwynk
 
 Periwynk is an AI implementation partner and learning resource for business owners. We work across industries and are not tied to any one solution.
 
@@ -49,4 +49,4 @@ There is no public email address on the website. Contact is through a free 30-mi
 - Privacy: https://periwynk.com/privacy.html
 - Terms: https://periwynk.com/terms.html
 - Book a free 30-minute call: https://cal.com/ewetse/intro
-- LinkedIn: https://www.linkedin.com/in/ewetsechisenga/
+- LinkedIn: https://www.linkedin.com/company/periwynk

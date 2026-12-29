@@ -43,18 +43,51 @@
     });
   });
 
-  if (!reduce && "IntersectionObserver" in window) {
+  var canScrollTimeline = window.CSS && CSS.supports && CSS.supports("animation-timeline: view()");
+  if (reduce) {
+    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-in"); });
+    document.querySelectorAll(".timeline").forEach(function (el) { el.classList.add("is-drawn"); });
+  } else if (canScrollTimeline) {
+    document.documentElement.classList.add("motion-scroll");
+  } else if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("motion-fallback");
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-in");
-          io.unobserve(entry.target);
-        }
+        entry.target.classList.toggle("is-in", entry.isIntersecting);
       });
-    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
     document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    var lineIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        entry.target.classList.toggle("is-drawn", entry.isIntersecting);
+      });
+    }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+    document.querySelectorAll(".timeline").forEach(function (el) { lineIo.observe(el); });
+
+    var mark = document.querySelector(".hero-mark");
+    if (mark) {
+      var ticking = false;
+      var driftHero = function () {
+        ticking = false;
+        var rect = mark.getBoundingClientRect();
+        var view = window.innerHeight || 1;
+        var progress = (view - rect.top) / (view + rect.height);
+        var clamped = Math.max(0, Math.min(1, progress));
+        var y = ((0.5 - clamped) * 26).toFixed(2);
+        var scale = (0.96 + clamped * 0.06).toFixed(3);
+        mark.style.transform = "translateY(" + y + "px) scale(" + scale + ")";
+      };
+      window.addEventListener("scroll", function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(driftHero);
+        }
+      }, { passive: true });
+      driftHero();
+    }
   } else {
     document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("is-in"); });
+    document.querySelectorAll(".timeline").forEach(function (el) { el.classList.add("is-drawn"); });
   }
 
   var bar = document.getElementById("stickyCta");
