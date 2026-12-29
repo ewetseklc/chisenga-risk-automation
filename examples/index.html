@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>AI and Workflow Automation Examples | Periwynk</title>
+  <meta name="description" content="Walkthroughs of AI and workflow automation examples from Periwynk. These show how the systems work and are not client case studies.">
+  <meta name="author" content="Ewetse Chisenga">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://periwynk.com/examples/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="alternate" type="application/rss+xml" title="Periwynk blog" href="/blog/rss.xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Periwynk">
+  <meta property="og:title" content="AI and Workflow Automation Examples | Periwynk">
+  <meta property="og:description" content="Walkthroughs of AI and workflow automation examples from Periwynk. These show how the systems work and are not client case studies.">
+  <meta property="og:url" content="https://periwynk.com/examples/">
+  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="The Periwynk flower mark and wordmark">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI and Workflow Automation Examples | Periwynk">
+  <meta name="twitter:description" content="Walkthroughs of AI and workflow automation examples from Periwynk. These show how the systems work and are not client case studies.">
+  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta name="twitter:image:alt" content="The Periwynk flower mark and wordmark">
+  <link rel="preload" href="/Fonts/Basique.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/Fonts/Basique_2.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YFLQ71NZKJ');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://periwynk.com/#organization",
+      "name": "Periwynk LLC",
+      "url": "https://periwynk.com/",
+      "logo": "https://periwynk.com/icon-512.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
+      "founder": {
+        "@id": "https://periwynk.com/#ewetse"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ewetsechisenga/"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "St. Louis",
+        "addressRegion": "MO",
+        "addressCountry": "US"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://periwynk.com/#ewetse",
+      "name": "Ewetse Chisenga",
+      "url": "https://www.linkedin.com/in/ewetsechisenga/",
+      "sameAs": [
+        "https://www.linkedin.com/in/ewetsechisenga/"
+      ],
+      "jobTitle": "Founder",
+      "worksFor": {
+        "@id": "https://periwynk.com/#organization"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://periwynk.com/#business",
+      "name": "Periwynk LLC",
+      "url": "https://periwynk.com/",
+      "logo": "https://periwynk.com/icon-512.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
+      "description": "AI consulting and implementation for businesses. We find where AI and automation fit, implement the changes with your team, and teach staff to use them well.",
+      "founder": {
+        "@id": "https://periwynk.com/#ewetse"
+      },
+      "areaServed": "United States",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "St. Louis",
+        "addressRegion": "MO",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/ewetsechisenga/"
+      ],
+      "serviceType": [
+        "AI consulting",
+        "AI opportunity assessment",
+        "AI implementation",
+        "Workflow automation",
+        "Team enablement"
+      ],
+      "parentOrganization": {
+        "@id": "https://periwynk.com/#organization"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://periwynk.com/#website",
+      "name": "Periwynk",
+      "url": "https://periwynk.com/",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://periwynk.com/#organization"
+      },
+      "description": "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://periwynk.com/examples/#webpage",
+      "url": "https://periwynk.com/examples/",
+      "name": "AI and Workflow Automation Examples | Periwynk",
+      "description": "Walkthroughs of AI and workflow automation examples from Periwynk. These show how the systems work and are not client case studies.",
+      "isPartOf": {
+        "@id": "https://periwynk.com/#website"
+      },
+      "about": {
+        "@id": "https://periwynk.com/#business"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://periwynk.com/examples/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://periwynk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Examples",
+          "item": "https://periwynk.com/examples/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav-shell wrap" aria-label="Primary">
+      <a href="/" class="logo" aria-label="Periwynk home">
+        <img class="logo-mark" src="/assets/brand/periwynk-mark-a.svg" alt="" width="28" height="28">
+        <img class="logo-word" src="/assets/brand/periwynk-wordmark.svg" alt="Periwynk" width="92" height="18">
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/ai-assessment/">AI assessment</a></li>
+        <li><a href="/examples/" aria-current="page">Examples</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+      <a class="btn btn-nav nav-cta" href="https://cal.com/ewetse/intro" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navDrawer" aria-label="Open menu"><span></span></button>
+    </nav>
+    <div class="nav-drawer wrap" id="navDrawer">
+      <a href="/#services">Services</a>
+      <a href="/ai-assessment/">AI assessment</a>
+      <a href="/examples/" aria-current="page">Examples</a>
+      <a href="/about/">About</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://cal.com/ewetse/intro" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span> <span aria-current="page">Examples</span></nav>
+        <p class="eyebrow">Examples</p>
+        <h1>Example workflows</h1>
+        <p class="lede">Walkthroughs of the kind of systems we set up. These are examples, not client case studies.</p>
+      </div>
+    </section>
+    <section class="section" id="workflows">
+      <div class="wrap reveal">
+        <div class="example-list">
+          <a class="example-row" href="/quote-follow-up-automation/"><strong>Quote follow-up</strong><span>A polite check-in after a quote goes out.</span></a>
+          <a class="example-row" href="/missed-call-text-back/"><strong>Missed-call replies</strong><span>A faster first reply when a call or inquiry arrives.</span></a>
+          <a class="example-row" href="/past-customer-rebooking/"><strong>Past-customer rebooking</strong><span>A well-timed reminder when repeat work comes due.</span></a>
+          <a class="example-row" href="/invoice-payment-follow-up/"><strong>Invoice follow-up</strong><span>A courteous reminder when payment is due.</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="section band-card" id="estimator">
+      <div class="wrap reveal">
+        <p class="eyebrow">Busywork estimator</p>
+        <h2>Where does your week go?</h2>
+        <p class="lede">Check the kinds of work that keep coming back, add rough hours, and see the week, month, and year add up.</p>
+        <form class="estimator" id="estimator-form" action="#estimator">
+    <fieldset class="task-list">
+      <legend class="visually-hidden">Common repetitive tasks</legend>
+      <div class="task" id="task-wrap-documents">
+        <div class="task-head">
+          <input type="checkbox" id="task-documents" name="documents">
+          <label for="task-documents">Processing documents</label>
+        </div>
+        <div class="task-fields">
+          <label for="hours-documents">Hours per week</label>
+          <input type="number" id="hours-documents" min="0" max="40" step="0.5" value="2" inputmode="decimal">
+          <input type="range" id="range-documents" min="0" max="20" step="0.5" value="2" aria-label="Hours per week for Processing documents">
+        </div>
+      </div><div class="task" id="task-wrap-comms">
+        <div class="task-head">
+          <input type="checkbox" id="task-comms" name="comms">
+          <label for="task-comms">Client communication and follow-up</label>
+        </div>
+        <div class="task-fields">
+          <label for="hours-comms">Hours per week</label>
+          <input type="number" id="hours-comms" min="0" max="40" step="0.5" value="2" inputmode="decimal">
+          <input type="range" id="range-comms" min="0" max="20" step="0.5" value="2" aria-label="Hours per week for Client communication and follow-up">
+        </div>
+      </div><div class="task" id="task-wrap-data">
+        <div class="task-head">
+          <input type="checkbox" id="task-data" name="data">
+          <label for="task-data">Moving data between systems</label>
+        </div>
+        <div class="task-fields">
+          <label for="hours-data">Hours per week</label>
+          <input type="number" id="hours-data" min="0" max="40" step="0.5" value="2" inputmode="decimal">
+          <input type="range" id="range-data" min="0" max="20" step="0.5" value="2" aria-label="Hours per week for Moving data between systems">
+        </div>
+      </div><div class="task" id="task-wrap-knowledge">
+        <div class="task-head">
+          <input type="checkbox" id="task-knowledge" name="knowledge">
+          <label for="task-knowledge">Finding information</label>
+        </div>
+        <div class="task-fields">
+          <label for="hours-knowledge">Hours per week</label>
+          <input type="number" id="hours-knowledge" min="0" max="40" step="0.5" value="2" inputmode="decimal">
+          <input type="range" id="range-knowledge" min="0" max="20" step="0.5" value="2" aria-label="Hours per week for Finding information">
+        </div>
+      </div>
+      <div class="rate-field">
+        <label for="hourly-rate">Optional hourly value of your time</label>
+        <input type="number" id="hourly-rate" min="0" step="1" inputmode="decimal" placeholder="75">
+      </div>
+    </fieldset>
+    <div class="result-panel" aria-live="polite">
+      <h3>Your estimate</h3>
+      <p id="estimator-empty">Select at least one task to see weekly, monthly, and yearly hours.</p>
+      <div id="estimator-results" hidden>
+        <div class="stat"><div class="stat-label"><span>This week</span><strong><span id="hours-week">0</span> hours</strong></div><div class="bar"><span id="bar-week"></span></div></div>
+        <div class="stat"><div class="stat-label"><span>This month, using 4 weeks</span><strong><span id="hours-month">0</span> hours</strong></div><div class="bar bar-month"><span id="bar-month"></span></div></div>
+        <div class="stat"><div class="stat-label"><span>This year, using 52 weeks</span><strong><span id="hours-year">0</span> hours</strong></div><div class="bar bar-year"><span id="bar-year"></span></div></div>
+        <p id="year-money-wrap" hidden>Rough yearly value of that time: <strong id="year-money"></strong></p>
+        <p class="sink" id="biggest-sink"></p>
+      </div>
+      <div id="estimator-live" class="visually-hidden" aria-live="polite"></div>
+      <p class="micro">Estimate based on the numbers you entered. Not a promise of results.</p>
+      <div class="btn-row">
+        <button class="btn btn-glass" type="button" id="copy-share">Copy share link</button>
+        <a class="btn " href="https://cal.com/ewetse/intro" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a>
+      </div>
+    </div>
+  </form>
+      </div>
+    </section>
+    <section class="cta-band band-peri" id="book">
+    <div class="wrap reveal">
+      <p class="eyebrow">Next step</p>
+      <h2>Tell us about your business</h2>
+      <p class="lede">Start with a free 30-minute call. We'll learn how your business runs and what takes up your week.</p>
+      <div class="btn-row"><a class="btn " href="https://cal.com/ewetse/intro" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a></div>
+      <p class="care">We care about you as well as your business.</p>
+    </div>
+  </section>
+  
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p><strong>Periwynk LLC</strong></p>
+        <p>Based in St. Louis, working with business owners nationwide.</p>
+      </div>
+      <p class="footer-links">
+        <a href="/ai-assessment/">AI assessment</a>
+        <a href="/examples/">Examples</a>
+        <a href="/industries/">Industries</a>
+        <a href="/about/">About</a>
+        <a href="/approach/">Approach</a>
+        <a href="/blog/">Blog</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="https://www.linkedin.com/in/ewetsechisenga/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+  <div class="sticky-cta" id="stickyCta" hidden><a class="btn btn-block" href="https://cal.com/ewetse/intro" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Link copied</div>
+  <script src="/assets/site.js"></script>
+</body>
+</html>
