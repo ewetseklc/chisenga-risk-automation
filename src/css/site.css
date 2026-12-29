@@ -452,6 +452,7 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
   bottom: 0.6rem;
   width: 1px;
   background: color-mix(in srgb, var(--periwinkle) 45%, transparent);
+  transform-origin: top center;
 }
 .tl-item { position: relative; padding: 0.35rem 0 0.35rem 3rem; }
 .tl-toggle {
@@ -715,11 +716,140 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
 .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 .reveal { opacity: 1; transform: none; }
-.js .reveal {
-  transform: translateY(12px);
-  transition: transform 500ms var(--ease);
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(26px) scale(0.985); }
+  to { opacity: 1; transform: none; }
 }
-.js .reveal.is-in { transform: none; }
+@keyframes row-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hero-drift {
+  from { transform: translateY(16px) scale(0.94); }
+  to { transform: translateY(-20px) scale(1.05); }
+}
+@keyframes draw-line {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+@keyframes band-rise {
+  from { opacity: 0.55; transform: translateY(32px); }
+  to { opacity: 1; transform: none; }
+}
+
+.motion-scroll .reveal,
+.motion-scroll .hero-mark,
+.motion-scroll .timeline::before,
+.motion-scroll .help-row,
+.motion-scroll .example-row,
+.motion-scroll .post-row,
+.motion-scroll .faq details,
+.motion-scroll .band-graphite,
+.motion-scroll .cta-band {
+  animation-duration: 1ms;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@supports (animation-timeline: view()) {
+  .motion-scroll .reveal {
+    animation-name: rise-in;
+    animation-timeline: view();
+    animation-range: entry 0% cover 32%;
+  }
+  .motion-scroll .hero-mark {
+    animation-name: hero-drift;
+    animation-timeline: view();
+    animation-range: cover 0% cover 100%;
+  }
+  .motion-scroll .timeline::before {
+    transform-origin: top center;
+    animation-name: draw-line;
+    animation-timeline: view();
+    animation-range: entry 8% cover 72%;
+  }
+  .motion-scroll .help-row,
+  .motion-scroll .example-row,
+  .motion-scroll .post-row,
+  .motion-scroll .faq details {
+    animation-name: row-in;
+    animation-timeline: view();
+    animation-range: entry 0% cover 24%;
+  }
+  .motion-scroll .help-row:nth-child(2),
+  .motion-scroll .example-row:nth-child(2),
+  .motion-scroll .post-row:nth-child(2),
+  .motion-scroll .faq details:nth-child(2) { animation-range: entry 6% cover 28%; }
+  .motion-scroll .help-row:nth-child(3),
+  .motion-scroll .example-row:nth-child(3),
+  .motion-scroll .post-row:nth-child(3),
+  .motion-scroll .faq details:nth-child(3) { animation-range: entry 12% cover 32%; }
+  .motion-scroll .help-row:nth-child(4),
+  .motion-scroll .example-row:nth-child(4),
+  .motion-scroll .post-row:nth-child(4),
+  .motion-scroll .faq details:nth-child(4) { animation-range: entry 18% cover 36%; }
+  .motion-scroll .band-graphite,
+  .motion-scroll .cta-band {
+    animation-name: band-rise;
+    animation-timeline: view();
+    animation-range: entry 0% cover 28%;
+  }
+}
+
+.motion-fallback .reveal {
+  opacity: 0;
+  transform: translateY(22px) scale(0.985);
+  transition: opacity 520ms var(--ease), transform 520ms var(--ease);
+}
+.motion-fallback .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+.motion-fallback .hero-mark {
+  transition: transform 80ms linear;
+}
+.motion-fallback .timeline::before {
+  transform: scaleY(0);
+  transform-origin: top center;
+  transition: transform 700ms var(--ease);
+}
+.motion-fallback .timeline.is-drawn::before { transform: scaleY(1); }
+.motion-fallback .help-row,
+.motion-fallback .example-row,
+.motion-fallback .post-row,
+.motion-fallback .faq details {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 420ms var(--ease), transform 420ms var(--ease);
+}
+.motion-fallback .reveal.is-in .help-row,
+.motion-fallback .reveal.is-in .example-row,
+.motion-fallback .reveal.is-in .post-row,
+.motion-fallback .reveal.is-in .faq details {
+  opacity: 1;
+  transform: none;
+}
+.motion-fallback .reveal.is-in .help-row:nth-child(2),
+.motion-fallback .reveal.is-in .example-row:nth-child(2),
+.motion-fallback .reveal.is-in .faq details:nth-child(2) { transition-delay: 60ms; }
+.motion-fallback .reveal.is-in .help-row:nth-child(3),
+.motion-fallback .reveal.is-in .example-row:nth-child(3),
+.motion-fallback .reveal.is-in .faq details:nth-child(3) { transition-delay: 120ms; }
+.motion-fallback .reveal.is-in .help-row:nth-child(4),
+.motion-fallback .reveal.is-in .example-row:nth-child(4),
+.motion-fallback .reveal.is-in .faq details:nth-child(4) { transition-delay: 180ms; }
+.motion-fallback .band-graphite,
+.motion-fallback .cta-band {
+  opacity: 0.72;
+  transform: translateY(18px);
+  transition: opacity 560ms var(--ease), transform 560ms var(--ease);
+}
+.motion-fallback .band-graphite:has(.reveal.is-in),
+.motion-fallback .cta-band:has(.reveal.is-in) {
+  opacity: 1;
+  transform: none;
+}
 
 .visually-hidden {
   position: absolute;
@@ -775,7 +905,20 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
     transition-duration: 0.01ms !important;
   }
   .hero-flower, .hero-orbit, .logo-mark { animation: none !important; }
-  .js .reveal { transform: none; }
+  .reveal,
+  .hero-mark,
+  .timeline::before,
+  .help-row,
+  .example-row,
+  .post-row,
+  .faq details,
+  .band-graphite,
+  .cta-band {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {

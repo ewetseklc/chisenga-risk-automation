@@ -23,6 +23,7 @@ const banned = [
   "#9eabd8",
   "#b7c0f0",
   "Each area has its own page",
+  "linkedin.com/in/ewetsechisenga",
 ];
 
 async function walk(dir, files = []) {

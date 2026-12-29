@@ -80,7 +80,7 @@ Each step stands on its own. The first call is free and lasts 30 minutes.
 - [Privacy](${SITE.url}/privacy.html)
 - [Terms](${SITE.url}/terms.html)
 - [Book a free 30-minute call](https://cal.com/ewetse/intro)
-- [Ewetse Chisenga on LinkedIn](${SITE.linkedin})
+- [Periwynk on LinkedIn](${SITE.linkedin})
 
 ## Contact
 
