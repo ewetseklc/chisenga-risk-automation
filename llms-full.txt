@@ -4,49 +4,164 @@ This file restates the public website in plain language. It does not add facts t
 
 ## Who
 
+Periwynk is an AI implementation partner and learning resource for business owners across the United States.
+
 Periwynk LLC is run by Ewetse Chisenga. The business is based in St. Louis, Missouri, and works with business owners across the United States. LinkedIn: https://www.linkedin.com/company/periwynk
 
-Periwynk is an AI implementation partner and learning resource for business owners. We work across industries and are not tied to any one solution.
+## Pages
 
-## What the work is
+## AI Consulting and Implementation for Businesses | Periwynk
 
-We find where AI and automation fit the way a team works, implement the changes with the owner, and teach staff to use them. We help with document-heavy work such as intake, applications, and reports, client communication and follow-up, moving data between systems, and finding answers in internal knowledge.
+URL: https://periwynk.com/
 
-We start small, with one process, one department, or one team at a time, and build from there. Each step stands on its own, so the owner and the team can stop after any one of them.
+Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time.
 
-## How we work
+## AI Opportunity Assessment for Businesses | Periwynk
 
-1. AI opportunity assessment. A focused session and a written report with a short list of where AI and automation would pay off, what to leave alone, and where to start. Implementation is a separate project.
-2. Implementation. The owner chooses what to change. We build and roll it out with the team, starting with the systems already in use.
-3. Ongoing partnership and team enablement. An optional monthly partnership. We keep things running and teach staff to use AI well.
+URL: https://periwynk.com/ai-assessment/
 
-The first call is free and lasts 30 minutes. We learn how the business runs and what takes up the week. Prices for later work are discussed on that call. They are not published on the website.
+An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start.
 
-## Example workflows (not client case studies)
+## AI Document Processing and Intake Automation | Periwynk
 
-- Quote follow-up automation: https://periwynk.com/quote-follow-up-automation/
-- Missed-call text back and inquiry replies: https://periwynk.com/missed-call-text-back/
-- Past-customer rebooking: https://periwynk.com/past-customer-rebooking/
-- Invoice payment follow-up: https://periwynk.com/invoice-payment-follow-up/
+URL: https://periwynk.com/help/document-work/
 
-The examples hub is https://periwynk.com/examples/. It also holds a busywork estimator. Estimates are based on the numbers entered and are not a promise of results.
+AI document processing uses AI to read incoming forms and files, check for missing information, and draft documents from existing records. We set this up for one document process at a time, such as intake packets, applications, or recurring reports.
 
-## Contact and pages
+Questions and answers:
+- Do we have to replace our current forms? We start with the forms and files you already use. If a change would help, we explain why first.
+- Will this write documents without a person reviewing them? No. A person reviews documents that need judgment before they go out. The aim is less chasing and retyping.
+- Where should we start? Start with one packet, one application type, or one recurring report.
+- How do I check whether AI extracted the right information from a document? Compare the extracted details with the original document, and have a person confirm anything that will be used for a decision.
 
-There is no public email address on the website. Contact is through a free 30-minute call or LinkedIn.
+## Automate Client Communication and Follow-Up | Periwynk
 
-- Home: https://periwynk.com/
-- AI assessment: https://periwynk.com/ai-assessment/
-- Examples: https://periwynk.com/examples/
-- Document-heavy work: https://periwynk.com/help/document-work/
-- Client communication: https://periwynk.com/help/client-communication/
-- Data between systems: https://periwynk.com/help/data-between-systems/
-- Internal knowledge: https://periwynk.com/help/internal-knowledge/
-- Industries: https://periwynk.com/industries/
-- About: https://periwynk.com/about/
-- Approach: https://periwynk.com/approach/
-- Blog: https://periwynk.com/blog/
-- Privacy: https://periwynk.com/privacy.html
-- Terms: https://periwynk.com/terms.html
-- Book a free 30-minute call: https://cal.com/ewetse/intro
-- LinkedIn: https://www.linkedin.com/company/periwynk
+URL: https://periwynk.com/help/client-communication/
+
+Client communication automation sends timely replies and follow-ups based on rules you set, and hands the conversation to a person when needed. We help your team apply it to new inquiries, client updates, and follow-ups.
+
+Questions and answers:
+- Will messages go out without us seeing them? You decide. We set the wording, the timing, and when a person should step in before messages go out.
+- Can this cover more than phone calls? Yes. The same idea applies to inquiries, updates, and follow-ups that arrive in other ways.
+- Where can we see an example? The example workflows show quote follow-up, missed-call replies, rebooking, and invoice reminders.
+- Which customer messages should always be answered by a person? Any message that needs judgment, or that the customer expects a person to handle, should go to a person.
+
+## Stop Duplicate Data Entry Between Systems | Periwynk
+
+URL: https://periwynk.com/help/data-between-systems/
+
+Automating data transfer between systems means entering information once and passing it to every system that needs it. We trace one handoff, agree on how the fields match, and connect the systems you already use.
+
+Questions and answers:
+- Do we have to change systems? We start with what you already use. If something different would help, we explain why before changing anything.
+- Is this a large integration project? We start with one process, one department, or one team, and build from there.
+- What if a field does not match? We agree the rules with you, and a person reviews the exceptions.
+- How do I decide which system holds the correct record? Use the system your team already treats as the source of truth for that record, and send updates from there.
+
+## AI Search for Internal Documents | Periwynk
+
+URL: https://periwynk.com/help/internal-knowledge/
+
+AI search for internal documents lets staff ask a question in plain language and find the relevant passage in company files and procedures. We start with one set of documents and name the person responsible for keeping them current.
+
+Questions and answers:
+- Do we need a new knowledge base first? We start with the documents and procedures you already have.
+- Will staff still check the source? Yes. The aim is to find the right passage faster, then let a person confirm it.
+- Where should we start? Start with one team and the questions they answer most often.
+- How do I prepare company documents before using AI to search them? Start with the current version of each procedure, set aside outdated copies, and name the person who keeps the files current.
+- How can I keep confidential documents out of AI search? Leave confidential documents out of the first set. Start with materials staff are already allowed to read.
+
+## AI and Workflow Automation Examples | Periwynk
+
+URL: https://periwynk.com/examples/
+
+Walkthroughs of AI and workflow automation examples from Periwynk. These show how the systems work and are not client case studies.
+
+## AI Automation for Different Industries | Periwynk
+
+URL: https://periwynk.com/industries/
+
+Common AI and automation opportunities for insurance agencies, professional service firms, and service businesses, from client intake to follow-up.
+
+## About Periwynk | Ewetse Chisenga
+
+URL: https://periwynk.com/about/
+
+Periwynk is an AI implementation partner and learning resource for business owners. Meet Ewetse Chisenga and start with a free 30-minute call.
+
+## How AI Implementation Works at Periwynk
+
+URL: https://periwynk.com/approach/
+
+We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.
+
+## Quote Follow-Up Automation, Set Up With You | Periwynk
+
+URL: https://periwynk.com/quote-follow-up-automation/
+
+Quote follow-up automation means every quote gets a polite check-in, and you can see which ones still need a call. We set this up with you, starting from the way you already send quotes.
+
+Questions and answers:
+- What does quote follow-up automation do? It sends a polite check-in after a quote goes out, and it shows you which quotes still need a call from you.
+- Will messages go out without me seeing them? We set it up together. You decide the wording, the timing, and when a person should step in.
+- Do I need to change how I write quotes? No. We start with how you send quotes today.
+- Is this a client case study? No. This page describes the kind of system we set up. It is not a client case study.
+
+## Missed-Call Text Back for Small Businesses | Periwynk
+
+URL: https://periwynk.com/missed-call-text-back/
+
+Missed-call text back means a person hears from you quickly after a missed call or a new inquiry. We set this up with you, so the conversation keeps going even when you are already with a customer.
+
+Questions and answers:
+- What happens when I miss a call? A short reply can go out to say you saw the call and will follow up, so the person is not left waiting in silence.
+- What about new inquiries that are not phone calls? The same idea applies. A new inquiry can get a prompt first reply, and the details can be saved for you.
+- Will this replace me answering people? No. It covers the first reply and the details. You take the conversation when it needs a person.
+- Is this a client case study? No. This page describes the kind of system we set up. It is not a client case study.
+
+## Past Customer Rebooking for Small Businesses | Periwynk
+
+URL: https://periwynk.com/past-customer-rebooking/
+
+Past-customer rebooking means previous customers hear from you when it is time for repeat work. We set up gentle, on-time reminders with you, so that follow-up does not depend on a spare hour.
+
+Questions and answers:
+- What does past-customer rebooking do? It reminds past customers when it is time for repeat work, using wording and timing you choose.
+- Will customers get messages too often? We set the interval together. The aim is one well-timed reminder, not a stream of notes.
+- What if someone replies? Replies come back to you. You can book them, change the timing, or stop the reminder.
+- Is this a client case study? No. This page describes the kind of system we set up. It is not a client case study.
+
+## Invoice Payment Follow-Up for Small Businesses | Periwynk
+
+URL: https://periwynk.com/invoice-payment-follow-up/
+
+Invoice follow-up automation means unpaid invoices get a polite reminder on time, without you spending the evening chasing them. We set this up with you, and you stay in charge of any conversation that needs a person.
+
+Questions and answers:
+- What does invoice follow-up automation do? It sends polite payment reminders on a schedule you choose, so overdue invoices do not wait for a spare evening.
+- Will the reminders sound harsh? No. We write them together. The tone stays clear and courteous.
+- What if a customer has a question about the invoice? You handle that conversation. The reminder is only the first, polite nudge.
+- Is this a client case study? No. This page describes the kind of system we set up. It is not a client case study.
+
+## AI Guides for Business Owners | Periwynk Blog
+
+URL: https://periwynk.com/blog/
+
+Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.
+
+## Privacy Policy | Periwynk
+
+URL: https://periwynk.com/privacy.html
+
+How Periwynk LLC handles the information you share.
+
+## Terms of Service | Periwynk
+
+URL: https://periwynk.com/terms.html
+
+Terms for working with Periwynk LLC.
+
+
+## Contact
+
+There is no public email address on the website. Contact is through a free 30-minute call or LinkedIn: https://www.linkedin.com/company/periwynk

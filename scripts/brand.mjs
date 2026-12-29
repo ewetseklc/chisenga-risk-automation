@@ -86,6 +86,13 @@ og.paste(word_png, ((1200-word_png.width)//2, 740), word_png)
 rgb = og.convert("RGB")
 rgb.save("assets/og/periwynk-launch-periwinkle-1200.png", quality=92)
 rgb.save("assets/og/periwynk-launch-violet-1200.png", quality=92)
+
+wide = Image.new("RGBA", (1200, 630), cream)
+wide_glyph = render(mark, 280)
+wide.paste(wide_glyph, (120, 175), wide_glyph)
+wide_word = Image.open(BytesIO(cairosvg.svg2png(bytestring=word, output_width=520))).convert("RGBA")
+wide.paste(wide_word, (460, 270), wide_word)
+wide.convert("RGB").save("assets/og/periwynk-launch-periwinkle-1200x630.png", quality=92)
 print("Brand assets written from Logo A in periwinkle.")
 `,
 ]);

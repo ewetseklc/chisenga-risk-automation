@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>document.documentElement.classList.add("js");</script>
-  <title>How we work | Periwynk</title>
+  <title>How AI Implementation Works at Periwynk</title>
   <meta name="description" content="We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.">
   <meta name="author" content="Ewetse Chisenga">
   <meta name="robots" content="index, follow">
@@ -19,28 +19,36 @@
   <link rel="alternate" type="application/rss+xml" title="Periwynk blog" href="/blog/rss.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Periwynk">
-  <meta property="og:title" content="How we work | Periwynk">
+  <meta property="og:title" content="How AI Implementation Works at Periwynk">
   <meta property="og:description" content="We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.">
   <meta property="og:url" content="https://periwynk.com/approach/">
-  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Periwynk flower mark and wordmark">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How we work | Periwynk">
+  <meta name="twitter:title" content="How AI Implementation Works at Periwynk">
   <meta name="twitter:description" content="We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.">
-  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png">
   <meta name="twitter:image:alt" content="The Periwynk flower mark and wordmark">
-  <link rel="preload" href="/Fonts/Basique.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="/Fonts/Basique_2.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/Fonts/Basique.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/Fonts/Basique_2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/brand/periwynk-mark-a.svg" as="image" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-YFLQ71NZKJ');
+    function loadAnalytics() {
+      var script = document.createElement('script');
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ';
+      script.async = true;
+      document.head.appendChild(script);
+    }
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, { timeout: 2500 });
+    else window.addEventListener('load', loadAnalytics);
   </script>
   <script type="application/ld+json">
 {
@@ -49,15 +57,23 @@
     {
       "@type": "Organization",
       "@id": "https://periwynk.com/#organization",
-      "name": "Periwynk LLC",
+      "name": "Periwynk",
+      "legalName": "Periwynk LLC",
       "url": "https://periwynk.com/",
       "logo": "https://periwynk.com/icon-512.png",
-      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png",
+      "description": "Periwynk is an AI implementation partner and learning resource for business owners across the United States.",
       "founder": {
         "@id": "https://periwynk.com/#ewetse"
       },
       "sameAs": [
         "https://www.linkedin.com/company/periwynk"
+      ],
+      "areaServed": "United States",
+      "knowsAbout": [
+        "AI implementation",
+        "AI opportunity assessment",
+        "workflow automation"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -77,38 +93,6 @@
       }
     },
     {
-      "@type": "ProfessionalService",
-      "@id": "https://periwynk.com/#business",
-      "name": "Periwynk LLC",
-      "url": "https://periwynk.com/",
-      "logo": "https://periwynk.com/icon-512.png",
-      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
-      "description": "AI consulting and implementation for businesses. We find where AI and automation fit, implement the changes with your team, and teach staff to use them well.",
-      "founder": {
-        "@id": "https://periwynk.com/#ewetse"
-      },
-      "areaServed": "United States",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "St. Louis",
-        "addressRegion": "MO",
-        "addressCountry": "US"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/periwynk"
-      ],
-      "serviceType": [
-        "AI consulting",
-        "AI opportunity assessment",
-        "AI implementation",
-        "Workflow automation",
-        "Team enablement"
-      ],
-      "parentOrganization": {
-        "@id": "https://periwynk.com/#organization"
-      }
-    },
-    {
       "@type": "WebSite",
       "@id": "https://periwynk.com/#website",
       "name": "Periwynk",
@@ -117,21 +101,24 @@
       "publisher": {
         "@id": "https://periwynk.com/#organization"
       },
-      "description": "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well."
+      "description": "Periwynk is an AI implementation partner and learning resource for business owners across the United States."
     },
     {
       "@type": "WebPage",
       "@id": "https://periwynk.com/approach/#webpage",
       "url": "https://periwynk.com/approach/",
-      "name": "How we work | Periwynk",
-      "description": "We start small, with one process, one department, or one team at a time.",
+      "name": "How AI Implementation Works at Periwynk",
+      "description": "We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.",
       "isPartOf": {
         "@id": "https://periwynk.com/#website"
       },
       "about": {
-        "@id": "https://periwynk.com/#business"
+        "@id": "https://periwynk.com/#organization"
       },
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "breadcrumb": {
+        "@id": "https://periwynk.com/approach/#breadcrumb"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -148,6 +135,28 @@
           "position": 2,
           "name": "Approach",
           "item": "https://periwynk.com/approach/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://periwynk.com/approach/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What do we need to provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You need to show us how the work runs today and where the week gets stuck. We start from the process, department, or team you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a change tested before daily use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree a clear test for when the change is done, and your team tries it on the real work before it becomes the daily habit."
+          }
         }
       ]
     }
@@ -188,7 +197,8 @@
       <div class="wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span> <span aria-current="page">Approach</span></nav>
         <p class="eyebrow">How we work</p>
-        <h1>From assessment to everyday use</h1>
+        <h1>How we implement AI in your business</h1>
+        <p class="lede">AI implementation is the process of putting AI and automation into the daily work of a business. We do it in three steps, and you can stop after any of them.</p>
         <p class="lede">We start small, with one process, one department, or one team at a time, and build from there. Each step stands on its own, so you and your team get the most out of every engagement and can stop after any one of them.</p>
       </div>
     </section>
@@ -196,21 +206,35 @@
       <div class="wrap reveal">
         <ol class="timeline" data-timeline>
           <li class="tl-item is-open">
-            <button class="tl-toggle" type="button" aria-expanded="true"><span class="tl-num">01</span><span class="tl-title">AI opportunity assessment</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></button>
+            <h2 class="tl-title"><button class="tl-toggle" type="button" aria-expanded="true"><span class="tl-num">01</span><span>AI opportunity assessment</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button></h2>
             <div class="tl-panel"><div><p>A session and a written report with a short list of where AI and automation would pay off, and where they wouldn't. Knowing where not to use AI matters as much as knowing where to use it.</p></div></div>
             <a class="tl-link" href="/ai-assessment/">Learn about the assessment</a>
           </li>
           <li class="tl-item">
-            <button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">02</span><span class="tl-title">Implementation</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></button>
+            <h2 class="tl-title"><button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">02</span><span>Implementation</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button></h2>
             <div class="tl-panel"><div><p>We build and roll out the changes you choose with your team, starting with the systems you already use.</p></div></div>
             <a class="tl-link" href="/examples/">View examples</a>
           </li>
           <li class="tl-item" id="partnership">
-            <button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">03</span><span class="tl-title">Ongoing partnership and team enablement</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></button>
+            <h2 class="tl-title"><button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">03</span><span>Ongoing partnership and team enablement</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button></h2>
             <div class="tl-panel"><div><p>An optional monthly partnership to keep things running and teach your staff to use AI well.</p></div></div>
             <a class="tl-link" href="/about/">About Periwynk</a>
           </li>
         </ol>
+      </div>
+    </section>
+    <section class="section" id="faq">
+      <div class="wrap reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions about how we work</h2>
+        <div class="faq"><details>
+      <summary>What do we need to provide?</summary>
+      <p>You need to show us how the work runs today and where the week gets stuck. We start from the process, department, or team you choose.</p>
+    </details>
+<details>
+      <summary>How is a change tested before daily use?</summary>
+      <p>We agree a clear test for when the change is done, and your team tries it on the real work before it becomes the daily habit.</p>
+    </details></div>
       </div>
     </section>
     <section class="cta-band band-peri" id="book">
@@ -232,6 +256,10 @@
       </div>
       <p class="footer-links">
         <a href="/ai-assessment/">AI assessment</a>
+        <a href="/help/document-work/">Documents</a>
+        <a href="/help/client-communication/">Follow-up</a>
+        <a href="/help/data-between-systems/">Data handoff</a>
+        <a href="/help/internal-knowledge/">Internal answers</a>
         <a href="/examples/">Examples</a>
         <a href="/industries/">Industries</a>
         <a href="/about/">About</a>
