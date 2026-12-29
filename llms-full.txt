@@ -1,67 +1,52 @@
 # Periwynk (full public summary)
 
-This file restates the public website in plain language for people and for assistants. It does not add facts that are not already on https://periwynk.com/. There are no published prices, client names, reviews or case-study results.
+This file restates the public website in plain language. It does not add facts that are not already on https://periwynk.com/. There are no published prices, client names, reviews, or case-study results.
 
 ## Who
 
-Periwynk LLC is run by Ewetse Chisenga, based in St. Louis, Missouri, serving business owners across the United States. The work is one to one. Ewetse studied Actuarial Science. His background in actuarial science and data analysis is used to look at where time and money are being lost, work from the evidence, and measure the difference. That background brings care and rigor to the work.
+Periwynk LLC is run by Ewetse Chisenga. The business is based in St. Louis, Missouri, and works with business owners across the United States. LinkedIn: https://www.linkedin.com/in/ewetsechisenga/
 
-LinkedIn: https://www.linkedin.com/in/ewetsechisenga/
+Periwynk is an AI implementation partner and learning resource for business owners. We work across industries and are not tied to any one solution.
 
 ## What the work is
 
-Ewetse offers done-with-you AI and workflow automation for business owners. He helps take repetitive work off the owner's plate, like follow-ups, inquiries and paperwork. He looks at how the work happens now, then sets up the fixes with the owner, starting with the tools and routines they already use. He handles the technical side and explains each change clearly, so the owner saves time and fewer inquiries get missed.
+We find where AI and automation fit the way a team works, implement the changes with the owner, and teach staff to use them. We help with document-heavy work such as intake, applications, and reports, client communication and follow-up, moving data between systems, and finding answers in internal knowledge.
 
-The little things can take over a day: following up with an inquiry, copying details between notes and spreadsheets, checking that nothing has been missed. Each task seems small, until they fill the day and follow the owner home. The work is to look closely at where time and money are going, then help take that work off their plate.
+We start small, with one process, one department, or one team at a time, and build from there. Each step stands on its own, so the owner and the team can stop after any one of them.
 
-The homepage includes a busywork estimator. A visitor can check common repetitive tasks, enter rough hours per week, and see weekly, monthly, and yearly hours. The estimate is based on the numbers entered. It is not a promise of results.
+## How we work
 
-## How it works (done with you)
+1. AI opportunity assessment. A paid session and a written report with a short list of where AI and automation would pay off, what to leave alone, and where to start. Implementation is a separate project.
+2. Implementation. The owner chooses what to change. We build and roll it out with the team, starting with the systems already in use.
+3. Ongoing partnership and team enablement. An optional monthly partnership. We keep things running and teach staff to use AI well.
 
-1. MAP. It starts with a free 15-minute call to find one thing eating up the week. The call is for learning about the business and what eats up the week. It is not a sales pitch. If it looks useful, the next step is a paid mapping session. The owner shows what happens day to day, where things get held up, and what keeps landing back on their desk. Then they choose a clear place to start.
-2. BUILD. Ewetse sets up the fixes with the owner, starting with the tools and routines they already use. He handles the technical side and explains each change clearly.
-3. EXTEND. After that, ongoing help is optional and month-to-month. He checks what is working, fixes what needs attention, and helps things keep up as the business changes. They agree on a clear measure of progress.
-
-Ewetse takes time to understand what the owner is carrying before suggesting what to change. The owner shows how the work happens today, even if it feels a little messy. He starts with what they already use. If he thinks something different would help, he explains why and talks it through before changing anything.
-
-Most of the work happens over video calls, so it does not matter where the owner is.
-
-## Cost
-
-The first 15-minute call is free. If it is useful, the next step is a paid mapping session. Ongoing help is optional. Prices are not published on the website; they are talked through on the call.
-
-## Who it is for
-
-A good place to start if:
-
-- The same repetitive tasks keep taking time away from customers, the team, or home.
-- Missed follow-ups, duplicate work, or delays are costing money.
-- The owner wants a simpler way of working, with someone to help figure it out.
-- They are ready to share how things work today, even if it feels a little messy.
+The first call is free and lasts 30 minutes. We learn how the business runs and what takes up the week. Prices for later work are discussed on that call. They are not published on the website.
 
 ## Example workflows (not client case studies)
-
-These pages describe the kind of system Ewetse sets up. They are not client case studies and must not be presented as client results:
 
 - Quote follow-up automation: https://periwynk.com/quote-follow-up-automation/
 - Missed-call text back and inquiry replies: https://periwynk.com/missed-call-text-back/
 - Past-customer rebooking: https://periwynk.com/past-customer-rebooking/
 - Invoice payment follow-up: https://periwynk.com/invoice-payment-follow-up/
 
-The homepage also has clickable before-and-after walkthroughs of those four workflows.
+The examples hub is https://periwynk.com/examples/. It also holds a busywork estimator. Estimates are based on the numbers entered and are not a promise of results.
 
 ## Contact and pages
 
-There is no public email address on the website. Contact is through a free 15-minute call or LinkedIn.
+There is no public email address on the website. Contact is through a free 30-minute call or LinkedIn.
 
 - Home: https://periwynk.com/
-- Approach (including frequent questions): https://periwynk.com/approach/
-- Quote follow-up automation: https://periwynk.com/quote-follow-up-automation/
-- Missed-call text back: https://periwynk.com/missed-call-text-back/
-- Past-customer rebooking: https://periwynk.com/past-customer-rebooking/
-- Invoice payment follow-up: https://periwynk.com/invoice-payment-follow-up/
+- AI assessment: https://periwynk.com/ai-assessment/
+- Examples: https://periwynk.com/examples/
+- Document-heavy work: https://periwynk.com/help/document-work/
+- Client communication: https://periwynk.com/help/client-communication/
+- Data between systems: https://periwynk.com/help/data-between-systems/
+- Internal knowledge: https://periwynk.com/help/internal-knowledge/
+- Industries: https://periwynk.com/industries/
+- About: https://periwynk.com/about/
+- Approach: https://periwynk.com/approach/
 - Blog: https://periwynk.com/blog/
 - Privacy: https://periwynk.com/privacy.html
 - Terms: https://periwynk.com/terms.html
-- Book a free 15-minute call: https://cal.com/ewetse/intro
+- Book a free 30-minute call: https://cal.com/ewetse/intro
 - LinkedIn: https://www.linkedin.com/in/ewetsechisenga/
