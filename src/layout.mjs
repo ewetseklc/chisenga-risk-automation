@@ -86,12 +86,16 @@ function orgGraph() {
     {
       "@type": "Organization",
       "@id": `${SITE.url}/#organization`,
-      name: SITE.legalName,
+      name: SITE.name,
+      legalName: SITE.legalName,
       url: `${SITE.url}/`,
       logo: `${SITE.url}/icon-512.png`,
       image: SITE.ogImage,
+      description: SITE.description,
       founder: { "@id": `${SITE.url}/#ewetse` },
       sameAs: [SITE.linkedin],
+      areaServed: "United States",
+      knowsAbout: ["AI implementation", "AI opportunity assessment", "workflow automation"],
       address: {
         "@type": "PostalAddress",
         addressLocality: "St. Louis",
@@ -108,49 +112,24 @@ function orgGraph() {
       worksFor: { "@id": `${SITE.url}/#organization` },
     },
     {
-      "@type": "ProfessionalService",
-      "@id": `${SITE.url}/#business`,
-      name: SITE.legalName,
-      url: `${SITE.url}/`,
-      logo: `${SITE.url}/icon-512.png`,
-      image: SITE.ogImage,
-      description:
-        "AI consulting and implementation for businesses. We find where AI and automation fit, implement the changes with your team, and teach staff to use them well.",
-      founder: { "@id": `${SITE.url}/#ewetse` },
-      areaServed: "United States",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "St. Louis",
-        addressRegion: "MO",
-        addressCountry: "US",
-      },
-      sameAs: [SITE.linkedin],
-      serviceType: [
-        "AI consulting",
-        "AI opportunity assessment",
-        "AI implementation",
-        "Workflow automation",
-        "Team enablement",
-      ],
-      parentOrganization: { "@id": `${SITE.url}/#organization` },
-    },
-    {
       "@type": "WebSite",
       "@id": `${SITE.url}/#website`,
       name: SITE.name,
       url: `${SITE.url}/`,
       inLanguage: "en-US",
       publisher: { "@id": `${SITE.url}/#organization` },
-      description:
-        "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well.",
+      description: SITE.description,
     },
   ];
 }
 
 export function renderPage(page) {
   const path = page.path;
-  const canonical = page.canonical || `${SITE.url}${path === "/index.html" ? "/" : path}`;
+  const canonical = page.canonical === null ? null : page.canonical || `${SITE.url}${path === "/index.html" ? "/" : path}`;
   const robots = page.robots || "index, follow";
+  const ogImage = page.ogImage || SITE.ogImage;
+  const ogWidth = page.ogImageWidth || SITE.ogImageWidth;
+  const ogHeight = page.ogImageHeight || SITE.ogImageHeight;
   const graph = [...orgGraph(), ...(page.schema || [])];
   const json = JSON.stringify({ "@context": "https://schema.org", "@graph": graph }, null, 2);
 
@@ -164,7 +143,7 @@ export function renderPage(page) {
   <meta name="description" content="${escapeHtml(page.description)}">
   <meta name="author" content="${SITE.founder}">
   <meta name="robots" content="${robots}">
-  <link rel="canonical" href="${canonical}">
+  ${canonical ? `<link rel="canonical" href="${canonical}">` : ""}
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
@@ -178,25 +157,33 @@ export function renderPage(page) {
   <meta property="og:title" content="${escapeHtml(page.title)}">
   <meta property="og:description" content="${escapeHtml(page.description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${SITE.ogImage}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image" content="${ogImage}">
+  <meta property="og:image:width" content="${ogWidth}">
+  <meta property="og:image:height" content="${ogHeight}">
   <meta property="og:image:alt" content="The Periwynk flower mark and wordmark">
   <meta property="og:locale" content="${SITE.locale}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(page.title)}">
   <meta name="twitter:description" content="${escapeHtml(page.description)}">
-  <meta name="twitter:image" content="${SITE.ogImage}">
+  <meta name="twitter:image" content="${ogImage}">
   <meta name="twitter:image:alt" content="The Periwynk flower mark and wordmark">
-  <link rel="preload" href="/Fonts/Basique.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="/Fonts/Basique_2.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/Fonts/Basique.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/Fonts/Basique_2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/brand/periwynk-mark-a.svg" as="image" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${SITE.ga}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', '${SITE.ga}');
+    function loadAnalytics() {
+      var script = document.createElement('script');
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=${SITE.ga}';
+      script.async = true;
+      document.head.appendChild(script);
+    }
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, { timeout: 2500 });
+    else window.addEventListener('load', loadAnalytics);
   </script>
   <script type="application/ld+json">
 ${json}
@@ -232,6 +219,10 @@ ${page.body}
       </div>
       <p class="footer-links">
         <a href="/ai-assessment/">AI assessment</a>
+        <a href="/help/document-work/">Documents</a>
+        <a href="/help/client-communication/">Follow-up</a>
+        <a href="/help/data-between-systems/">Data handoff</a>
+        <a href="/help/internal-knowledge/">Internal answers</a>
         <a href="/examples/">Examples</a>
         <a href="/industries/">Industries</a>
         <a href="/about/">About</a>

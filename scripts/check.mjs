@@ -4,9 +4,12 @@ import { fileURLToPath } from "node:url";
 import { dirname } from "node:path";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const skip = new Set([".git", "node_modules", "src", "scripts", "Fonts"]);
+const dist = join(root, "dist");
 const banned = [
   "—",
+  "&mdash;",
+  "&#8212;",
+  "&#x2014;",
   "not a sales pitch",
   "not a pitch",
   "no pressure",
@@ -24,11 +27,14 @@ const banned = [
   "#b7c0f0",
   "Each area has its own page",
   "linkedin.com/in/ewetsechisenga",
+  "A real portrait will go here",
+  "Photo of Ewetse Chisenga",
+  "CRA",
+  "chisenga-risk",
 ];
 
 async function walk(dir, files = []) {
   for (const name of await readdir(dir)) {
-    if (skip.has(name) || name.startsWith(".")) continue;
     const path = join(dir, name);
     const info = await stat(path);
     if (info.isDirectory()) await walk(path, files);
@@ -37,16 +43,44 @@ async function walk(dir, files = []) {
   return files;
 }
 
-const files = await walk(root);
+const files = await walk(dist);
 const htmlFiles = files.filter((file) => file.endsWith(".html") && !file.endsWith("_template.html"));
 const errors = [];
 
+const forbidden = [
+  "CHANGES.md",
+  "@V4-Homepage-Spec.md",
+  "README.md",
+  "A.png",
+  "CRA Favicon.png",
+  ".DS_Store",
+  "blog/_template.html",
+];
+for (const name of forbidden) {
+  try {
+    await stat(join(dist, name));
+    errors.push(`Published output contains ${name}`);
+  } catch {}
+}
+for (const dir of ["src", "scripts"]) {
+  try {
+    await stat(join(dist, dir));
+    errors.push(`Published output contains ${dir}/`);
+  } catch {}
+}
+
 for (const file of files) {
   if (!/\.(html|css|js|txt|xml|svg|md)$/.test(file)) continue;
-  if (file.includes("CHANGES.md") || file.includes("@V4-Homepage-Spec.md")) continue;
   const text = await readFile(file, "utf8");
+  const lower = text.toLowerCase();
   for (const item of banned) {
-    if (text.includes(item)) errors.push(`${relative(root, file)} contains banned text: ${item}`);
+    const haystack = item === "Evan" || item === "CRA" ? text : lower;
+    const needle = item === "Evan" || item === "CRA" ? item : item.toLowerCase();
+    if (item === "CRA") {
+      if (/\bCRA\b/.test(text)) errors.push(`${relative(dist, file)} contains banned text: CRA`);
+      continue;
+    }
+    if (haystack.includes(needle)) errors.push(`${relative(dist, file)} contains banned text: ${item}`);
   }
 }
 
@@ -58,7 +92,7 @@ for (const file of htmlFiles) {
     try {
       JSON.parse(match[1]);
     } catch (error) {
-      errors.push(`${relative(root, file)} has invalid JSON-LD: ${error.message}`);
+      errors.push(`${relative(dist, file)} has invalid JSON-LD: ${error.message}`);
     }
   }
   for (const match of text.matchAll(/href="(\/[^"]*)"/g)) {
@@ -69,9 +103,9 @@ for (const file of htmlFiles) {
 for (const href of hrefs) {
   if (!href || href === "/") continue;
   const candidates = [
-    join(root, href),
-    join(root, href, "index.html"),
-    join(root, href.replace(/\/$/, "") + ".html"),
+    join(dist, href),
+    join(dist, href, "index.html"),
+    join(dist, href.replace(/\/$/, "") + ".html"),
   ];
   let found = false;
   for (const candidate of candidates) {

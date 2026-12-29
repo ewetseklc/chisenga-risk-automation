@@ -4,11 +4,11 @@ import { bookingBtn, crumbs, ctaBand, faqBlock, faqSchema, helpRow } from "./lay
 const HOME_FAQ = [
   {
     q: "Do you work with my industry?",
-    a: "We work across industries. We start with your processes and recommend changes based on what we find.",
+    a: "Yes. We work across industries. We start with your processes and recommend changes based on what we find.",
   },
   {
     q: "Do we have to change our systems?",
-    a: "We start with what you already use. If something different would help, we explain why before changing anything.",
+    a: "No. We start with what you already use. If something different would help, we explain why before changing anything.",
   },
   {
     q: "What does it cost?",
@@ -32,16 +32,32 @@ function breadcrumb(path, items) {
   };
 }
 
-function webpage(path, name, description) {
-  return {
-    "@type": "WebPage",
+function webpage(path, name, description, extra = {}) {
+  const node = {
+    "@type": extra.type || "WebPage",
     "@id": `${SITE.url}${path}#webpage`,
     url: `${SITE.url}${path}`,
     name,
     description,
     isPartOf: { "@id": `${SITE.url}/#website` },
-    about: { "@id": `${SITE.url}/#business` },
+    about: { "@id": `${SITE.url}/#organization` },
     inLanguage: "en-US",
+  };
+  if (path !== "/") node.breadcrumb = { "@id": `${SITE.url}${path}#breadcrumb` };
+  if (extra.mainEntity) node.mainEntity = extra.mainEntity;
+  return node;
+}
+
+function serviceSchema(path, name, serviceType, description) {
+  return {
+    "@type": "Service",
+    "@id": `${SITE.url}${path}#service`,
+    name,
+    serviceType,
+    description,
+    url: `${SITE.url}${path}`,
+    provider: { "@id": `${SITE.url}/#organization` },
+    areaServed: "United States",
   };
 }
 
@@ -138,10 +154,10 @@ pages.push({
   file: "index.html",
   title: "AI Consulting and Implementation for Businesses | Periwynk",
   description:
-    "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well.",
+    "Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time.",
+  lastmod: "2026-12-29",
   schema: [
-    webpage("/", "AI Consulting and Implementation for Businesses | Periwynk", "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well."),
-    breadcrumb("/", [{ name: "Home", item: `${SITE.url}/` }]),
+    webpage("/", "AI Consulting and Implementation for Businesses | Periwynk", "Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time."),
     faqSchema(HOME_FAQ, `${SITE.url}/#faq`),
   ],
   body: `
@@ -150,7 +166,7 @@ pages.push({
         <div class="hero-copy">
           <p class="eyebrow">AI implementation partner</p>
           <h1>AI consulting and implementation for your business</h1>
-          <p class="lede">We find where AI and automation fit the way your team works, implement the changes with you, and teach your staff to use them.</p>
+          <p class="lede">Periwynk is an AI implementation partner and learning resource for business owners. We find where AI and automation fit your business, implement the changes with you, and teach your team to use them.</p>
           <div class="btn-row">
             ${bookingBtn()}
             <a class="btn btn-glass" href="#services">See how we work</a>
@@ -159,7 +175,7 @@ pages.push({
         </div>
         <div class="hero-mark" aria-hidden="true">
           <span class="hero-orbit"></span>
-          <img class="hero-flower" src="/assets/brand/periwynk-mark-a.svg" alt="" width="380" height="380">
+          <img class="hero-flower" src="/assets/brand/periwynk-mark-a.svg" alt="" width="380" height="380" fetchpriority="high">
         </div>
       </div>
     </section>
@@ -244,9 +260,12 @@ pages.push({
 });
 
 const assessmentFaq = [
-  { q: "What do we get from the assessment?", a: "A conversation about how your business works, a written report, and a short list of where to start." },
+  { q: "What do we get from the assessment?", a: "You get a focused session, a written report, and a short list of where to start." },
   { q: "Does the assessment include implementation?", a: "No. Implementation is a separate project. You decide whether to go ahead." },
   { q: "How long is the first call?", a: "The first call is free and lasts 30 minutes. We learn how your business runs and what takes up your week." },
+  { q: "How should I prepare for an AI opportunity assessment?", a: "Bring a short description of how the work runs today and where the week gets stuck. That is enough to start." },
+  { q: "Which tasks should stay manual?", a: "Tasks that need judgment, a personal conversation, or a decision you want to keep yourself should stay manual." },
+  { q: "Can I implement the report myself?", a: "Yes. The report is yours to use. Implementation with us is a separate project." },
 ];
 
 pages.push({
@@ -254,6 +273,7 @@ pages.push({
   file: "ai-assessment/index.html",
   title: "AI Opportunity Assessment for Businesses | Periwynk",
   description: "An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start.",
+  lastmod: "2026-12-29",
   schema: [
     webpage("/ai-assessment/", "AI Opportunity Assessment for Businesses | Periwynk", "An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start."),
     breadcrumb("/ai-assessment/", [
@@ -264,7 +284,10 @@ pages.push({
     {
       "@type": "Service",
       name: "AI opportunity assessment",
-      provider: { "@id": `${SITE.url}/#business` },
+      "@id": `${SITE.url}/ai-assessment/#service`,
+      url: `${SITE.url}/ai-assessment/`,
+      serviceType: "AI opportunity assessment",
+      provider: { "@id": `${SITE.url}/#organization` },
       areaServed: "United States",
       description: "An AI opportunity assessment with a written report on where AI and automation would pay off, what to leave alone, and where to start.",
     },
@@ -275,7 +298,7 @@ pages.push({
         ${crumbs([{ href: "/", label: "Home" }, { label: "AI assessment" }])}
         <p class="eyebrow">Front door</p>
         <h1>AI opportunity assessment</h1>
-        <p class="lede">Find out where AI and automation would pay off in your business, and what to leave alone.</p>
+        <p class="lede">An AI opportunity assessment is a review of one process, department, or team to identify where AI and automation would pay off and where to leave things as they are. It includes a focused session and ends with a written report and a short, prioritized list.</p>
         <div class="btn-row">${bookingBtn()}</div>
         <p class="micro">${CTA.micro}</p>
       </div>
@@ -299,6 +322,7 @@ pages.push({
         <p class="eyebrow">What happens next</p>
         <h2>Implementation is a separate project</h2>
         <p class="lede">You decide whether to go ahead. Knowing where not to use AI matters as much as knowing where to use it. Even if you go no further with us, you will know what deserves your attention.</p>
+        <p class="lede">The assessment can look at processes such as <a class="text-link" href="/help/document-work/">document work</a>, <a class="text-link" href="/help/client-communication/">client communication and follow-up</a>, <a class="text-link" href="/help/data-between-systems/">data between systems</a>, and <a class="text-link" href="/help/internal-knowledge/">internal knowledge</a>.</p>
       </div>
     </section>
     <section class="section" id="faq">
@@ -315,10 +339,11 @@ pages.push({
 const helpPages = [
   {
     slug: "document-work",
-    title: "Document-heavy work",
+    title: "AI Document Processing and Intake Automation",
     h1: "Help with document-heavy work",
-    description: "We help businesses with intake, applications, and reports, so document-heavy work takes less of the week.",
-    intro: "Intake packets, applications, and reports often move by hand. We help your team collect the right details, check what is missing, and produce the documents the work already requires.",
+    description: "Use AI to check intake forms, flag missing documents, and draft reports from records your business already keeps, with a person reviewing the work.",
+    intro: "AI document processing uses AI to read incoming forms and files, check for missing information, and draft documents from existing records. We set this up for one document process at a time, such as intake packets, applications, or recurring reports.",
+    related: `<p>Related work: <a class="text-link" href="/help/data-between-systems/">moving data between systems</a> and <a class="text-link" href="/help/internal-knowledge/">finding answers in internal documents</a>.</p>`,
     problems: [
       ["Packets arrive incomplete", "Staff chase missing fields, signatures, or attachments before the real work can start."],
       ["The same details are typed twice", "Information from a form is copied into another system, then into a report."],
@@ -336,16 +361,17 @@ const helpPages = [
     ],
     faq: [
       { q: "Do we have to replace our current forms?", a: "We start with the forms and files you already use. If a change would help, we explain why first." },
-      { q: "Will this write documents without a person reviewing them?", a: "A person stays in charge of anything that needs judgment. The aim is less chasing and retyping." },
-      { q: "Where should we start?", a: "Usually with one packet, one application type, or one recurring report." },
+      { q: "Will this write documents without a person reviewing them?", a: "No. A person reviews documents that need judgment before they go out. The aim is less chasing and retyping." },
+      { q: "Where should we start?", a: "Start with one packet, one application type, or one recurring report." },
+      { q: "How do I check whether AI extracted the right information from a document?", a: "Compare the extracted details with the original document, and have a person confirm anything that will be used for a decision." },
     ],
   },
   {
     slug: "client-communication",
-    title: "Client communication",
+    title: "Automate Client Communication and Follow-Up",
     h1: "Help with client communication and follow-up",
-    description: "We help businesses keep inquiries, updates, and follow-ups moving, without losing the conversations that need a person.",
-    intro: "Inquiries, updates, and follow-ups fill the week. We help your team reply sooner, keep the thread together, and step in when a conversation needs a person.",
+    description: "Set up faster replies to new inquiries and timely follow-ups, while your team handles the conversations that need a person.",
+    intro: "Client communication automation sends timely replies and follow-ups based on rules you set, and hands the conversation to a person when needed. We help your team apply it to new inquiries, client updates, and follow-ups.",
     problems: [
       ["The first reply waits", "A missed call or new inquiry sits until someone has a spare minute."],
       ["Follow-up depends on memory", "Quotes, reminders, and check-ins happen when someone remembers."],
@@ -362,9 +388,10 @@ const helpPages = [
       ["Partnership", "Optional ongoing help keeps the rhythm steady and teaches staff how to use it."],
     ],
     faq: [
-      { q: "Will messages go out without us seeing them?", a: "We set it up together. You decide the wording, the timing, and when a person should step in." },
+      { q: "Will messages go out without us seeing them?", a: "You decide. We set the wording, the timing, and when a person should step in before messages go out." },
       { q: "Can this cover more than phone calls?", a: "Yes. The same idea applies to inquiries, updates, and follow-ups that arrive in other ways." },
       { q: "Where can we see an example?", a: "The example workflows show quote follow-up, missed-call replies, rebooking, and invoice reminders." },
+      { q: "Which customer messages should always be answered by a person?", a: "Any message that needs judgment, or that the customer expects a person to handle, should go to a person." },
     ],
     extra: `<div class="chip-row">
       <a class="chip" href="/quote-follow-up-automation/">Quote follow-up</a>
@@ -375,10 +402,11 @@ const helpPages = [
   },
   {
     slug: "data-between-systems",
-    title: "Data between systems",
+    title: "Stop Duplicate Data Entry Between Systems",
     h1: "Help moving data between systems",
-    description: "We help businesses stop copying the same details from one system to another.",
-    intro: "When the same name, date, or amount is typed into two or three places, the week fills with duplicate work. We help the details move once, into the places that need them.",
+    description: "Automate moving customer and business data between the systems you already use, with clear rules and a person reviewing exceptions.",
+    intro: "Automating data transfer between systems means entering information once and passing it to every system that needs it. We trace one handoff, agree on how the fields match, and connect the systems you already use.",
+    related: `<p>Related work: <a class="text-link" href="/help/document-work/">document processing and intake</a> and <a class="text-link" href="/help/internal-knowledge/">finding answers in internal documents</a>.</p>`,
     problems: [
       ["Copy and paste is the integration", "Staff move details from email, notes, or a spreadsheet into the system of record."],
       ["Records drift apart", "One place is updated, and the other still shows yesterday's information."],
@@ -398,14 +426,16 @@ const helpPages = [
       { q: "Do we have to change systems?", a: "We start with what you already use. If something different would help, we explain why before changing anything." },
       { q: "Is this a large integration project?", a: "We start with one process, one department, or one team, and build from there." },
       { q: "What if a field does not match?", a: "We agree the rules with you, and a person reviews the exceptions." },
+      { q: "How do I decide which system holds the correct record?", a: "Use the system your team already treats as the source of truth for that record, and send updates from there." },
     ],
   },
   {
     slug: "internal-knowledge",
-    title: "Internal knowledge",
+    title: "AI Search for Internal Documents",
     h1: "Help finding answers in internal knowledge",
-    description: "We help teams find answers in internal documents and procedures, without hunting through folders.",
-    intro: "Staff lose time looking for the current procedure, the last version of a file, or the answer someone already wrote down. We help those answers become easier to find.",
+    description: "Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.",
+    intro: "AI search for internal documents lets staff ask a question in plain language and find the relevant passage in company files and procedures. We start with one set of documents and name the person responsible for keeping them current.",
+    related: `<p>Related work: <a class="text-link" href="/help/document-work/">document processing and intake</a> and <a class="text-link" href="/help/data-between-systems/">moving data between systems</a>.</p>`,
     problems: [
       ["The answer lives in someone's head", "New questions wait until the person who knows is free."],
       ["Folders multiply", "The current procedure is hard to tell from last year's copy."],
@@ -424,7 +454,9 @@ const helpPages = [
     faq: [
       { q: "Do we need a new knowledge base first?", a: "We start with the documents and procedures you already have." },
       { q: "Will staff still check the source?", a: "Yes. The aim is to find the right passage faster, then let a person confirm it." },
-      { q: "Where should we start?", a: "With one team and the questions they answer most often." },
+      { q: "Where should we start?", a: "Start with one team and the questions they answer most often." },
+      { q: "How do I prepare company documents before using AI to search them?", a: "Start with the current version of each procedure, set aside outdated copies, and name the person who keeps the files current." },
+      { q: "How can I keep confidential documents out of AI search?", a: "Leave confidential documents out of the first set. Start with materials staff are already allowed to read." },
     ],
   },
 ];
@@ -436,6 +468,9 @@ for (const help of helpPages) {
     file: `help/${help.slug}/index.html`,
     title: `${help.title} | Periwynk`,
     description: help.description,
+    lastmod: "2026-12-29",
+    faq: help.faq,
+    intro: help.intro,
     schema: [
       webpage(path, `${help.title} | Periwynk`, help.description),
       breadcrumb(path, [
@@ -443,6 +478,7 @@ for (const help of helpPages) {
         { name: help.title, item: `${SITE.url}${path}` },
       ]),
       faqSchema(help.faq, `${SITE.url}${path}#faq`),
+      serviceSchema(path, help.title, help.title, help.description),
     ],
     body: `
       <section class="page-hero">
@@ -467,6 +503,9 @@ for (const help of helpPages) {
           <p class="eyebrow">What we build</p>
           <h2>What we put in place</h2>
           <ul class="plain-list">${help.builds.map((item) => `<li>${item}</li>`).join("")}</ul>
+          <p>To start, we look at the current process and the files or messages it already uses. A person reviews exceptions and anything that needs judgment.</p>
+          <p>Not sure which process to start with? See what's included in an <a class="text-link" href="/ai-assessment/">AI opportunity assessment</a>.</p>
+          ${help.related || ""}
           ${help.extra || ""}
         </div>
       </section>
@@ -482,7 +521,7 @@ for (const help of helpPages) {
               <button class="tl-toggle" type="button" aria-expanded="${i === 0 ? "true" : "false"}">
                 <span class="tl-num">0${i + 1}</span>
                 <span class="tl-title">${title}</span>
-                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
               </button>
               <div class="tl-panel"><div><p>${text}</p></div></div>
             </li>`
@@ -549,10 +588,11 @@ pages.push({
 pages.push({
   path: "/industries/",
   file: "industries/index.html",
-  title: "Industries and common problems | Periwynk",
-  description: "Common problems businesses face across industries, and where Periwynk can help.",
+  title: "AI Automation for Different Industries | Periwynk",
+  description: "Common AI and automation opportunities for insurance agencies, professional service firms, and service businesses, from client intake to follow-up.",
+  lastmod: "2026-12-29",
   schema: [
-    webpage("/industries/", "Industries and common problems | Periwynk", "Common problems businesses face across industries, and where Periwynk can help."),
+    webpage("/industries/", "AI Automation for Different Industries | Periwynk", "Common AI and automation opportunities for insurance agencies, professional service firms, and service businesses, from client intake to follow-up."),
     breadcrumb("/industries/", [
       { name: "Home", item: `${SITE.url}/` },
       { name: "Industries", item: `${SITE.url}/industries/` },
@@ -564,6 +604,7 @@ pages.push({
         ${crumbs([{ href: "/", label: "Home" }, { label: "Industries" }])}
         <p class="eyebrow">Across industries</p>
         <h1>Common problems, different businesses</h1>
+        <p class="lede">Insurance agencies, professional service firms, and service businesses often spend time on the same kinds of work: collecting information, answering clients, moving data, and finding the right procedure.</p>
         <p class="lede">We work across industries and are not tied to any one solution. The work usually starts with a familiar problem, then with how your team already handles it.</p>
       </div>
     </section>
@@ -571,7 +612,7 @@ pages.push({
       <div class="wrap reveal">
         <div class="problem-list">
           <article class="problem-item">
-            <h3>Insurance agencies</h3>
+            <h2>Insurance agencies</h2>
             <p>Applications, certificates, and client follow-up often move through several hands before anyone has a complete picture.</p>
             <div class="chip-row">
               <a class="chip" href="/help/document-work/">Document-heavy work</a>
@@ -579,7 +620,7 @@ pages.push({
             </div>
           </article>
           <article class="problem-item">
-            <h3>Banks and professional service firms</h3>
+            <h2>Banks and professional service firms</h2>
             <p>Intake, file assembly, and finding the current procedure can take longer than the advice or decision that follows.</p>
             <div class="chip-row">
               <a class="chip" href="/help/document-work/">Document-heavy work</a>
@@ -587,16 +628,17 @@ pages.push({
             </div>
           </article>
           <article class="problem-item">
-            <h3>Service businesses</h3>
+            <h2>Service businesses</h2>
             <p>Quotes go quiet, calls are missed, and invoices wait for a reminder that depends on leftover time.</p>
             <div class="chip-row">
               <a class="chip" href="/quote-follow-up-automation/">Quote follow-up</a>
               <a class="chip" href="/missed-call-text-back/">Missed-call replies</a>
+              <a class="chip" href="/past-customer-rebooking/">Past-customer rebooking</a>
               <a class="chip" href="/invoice-payment-follow-up/">Invoice follow-up</a>
             </div>
           </article>
           <article class="problem-item">
-            <h3>Any team copying the same details</h3>
+            <h2>Any team copying the same details</h2>
             <p>When information is retyped from one system into another, errors and delays follow the work around.</p>
             <div class="chip-row">
               <a class="chip" href="/help/data-between-systems/">Data between systems</a>
@@ -614,8 +656,12 @@ pages.push({
   file: "about/index.html",
   title: "About Periwynk | Ewetse Chisenga",
   description: "Periwynk is an AI implementation partner and learning resource for business owners. Meet Ewetse Chisenga and start with a free 30-minute call.",
+  lastmod: "2026-12-29",
   schema: [
-    webpage("/about/", "About Periwynk | Ewetse Chisenga", "Periwynk is an AI implementation partner and learning resource for business owners."),
+    webpage("/about/", "About Periwynk | Ewetse Chisenga", "Periwynk is an AI implementation partner and learning resource for business owners.", {
+      type: "AboutPage",
+      mainEntity: { "@id": `${SITE.url}/#organization` },
+    }),
     breadcrumb("/about/", [
       { name: "Home", item: `${SITE.url}/` },
       { name: "About", item: `${SITE.url}/about/` },
@@ -630,15 +676,10 @@ pages.push({
       </div>
     </section>
     <section class="section">
-      <div class="wrap split reveal">
-        <div class="photo-slot" role="img" aria-label="Photo slot for Ewetse Chisenga">
-          <div>
-            <strong>Photo of Ewetse Chisenga</strong>
-            <p>A real portrait will go here.</p>
-          </div>
-        </div>
+      <div class="wrap reveal">
         <div class="prose">
           <p>We care about three things as business owners: saving time, saving money, and making money. Periwynk was started to help other business owners and their teams do the same with AI.</p>
+          <p>Periwynk was founded by Ewetse Chisenga, who works directly with each business.</p>
           <p>Periwynk is an AI implementation partner and learning resource for business owners. We work across industries, giving owners and their teams the tools to compete and grow while simplifying their workday. We help with document-heavy work like intake, applications, and reports, client communication and follow-up, moving data between systems, and finding answers in internal knowledge.</p>
           <p>Most of us spend hours each week on work we don't need to be doing ourselves. The technology is already out there, and we bridge the gap between what it can do and what your business actually needs.</p>
           <p>${SCALE}</p>
@@ -664,21 +705,27 @@ pages.push({
 pages.push({
   path: "/approach/",
   file: "approach/index.html",
-  title: "How we work | Periwynk",
+  title: "How AI Implementation Works at Periwynk",
   description: "We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.",
+  lastmod: "2026-12-29",
   schema: [
-    webpage("/approach/", "How we work | Periwynk", "We start small, with one process, one department, or one team at a time."),
+    webpage("/approach/", "How AI Implementation Works at Periwynk", "We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership."),
     breadcrumb("/approach/", [
       { name: "Home", item: `${SITE.url}/` },
       { name: "Approach", item: `${SITE.url}/approach/` },
     ]),
+    faqSchema([
+      { q: "What do we need to provide?", a: "You need to show us how the work runs today and where the week gets stuck. We start from the process, department, or team you choose." },
+      { q: "How is a change tested before daily use?", a: "We agree a clear test for when the change is done, and your team tries it on the real work before it becomes the daily habit." },
+    ], `${SITE.url}/approach/#faq`),
   ],
   body: `
     <section class="page-hero">
       <div class="wrap">
         ${crumbs([{ href: "/", label: "Home" }, { label: "Approach" }])}
         <p class="eyebrow">How we work</p>
-        <h1>From assessment to everyday use</h1>
+        <h1>How we implement AI in your business</h1>
+        <p class="lede">AI implementation is the process of putting AI and automation into the daily work of a business. We do it in three steps, and you can stop after any of them.</p>
         <p class="lede">${SCALE}</p>
       </div>
     </section>
@@ -686,21 +733,31 @@ pages.push({
       <div class="wrap reveal">
         <ol class="timeline" data-timeline>
           <li class="tl-item is-open">
-            <button class="tl-toggle" type="button" aria-expanded="true"><span class="tl-num">01</span><span class="tl-title">AI opportunity assessment</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></button>
+            <h2 class="tl-title"><button class="tl-toggle" type="button" aria-expanded="true"><span class="tl-num">01</span><span>AI opportunity assessment</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button></h2>
             <div class="tl-panel"><div><p>A session and a written report with a short list of where AI and automation would pay off, and where they wouldn't. Knowing where not to use AI matters as much as knowing where to use it.</p></div></div>
             <a class="tl-link" href="/ai-assessment/">Learn about the assessment</a>
           </li>
           <li class="tl-item">
-            <button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">02</span><span class="tl-title">Implementation</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></button>
+            <h2 class="tl-title"><button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">02</span><span>Implementation</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button></h2>
             <div class="tl-panel"><div><p>We build and roll out the changes you choose with your team, starting with the systems you already use.</p></div></div>
             <a class="tl-link" href="/examples/">View examples</a>
           </li>
           <li class="tl-item" id="partnership">
-            <button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">03</span><span class="tl-title">Ongoing partnership and team enablement</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span></button>
+            <h2 class="tl-title"><button class="tl-toggle" type="button" aria-expanded="false"><span class="tl-num">03</span><span>Ongoing partnership and team enablement</span><span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span></button></h2>
             <div class="tl-panel"><div><p>An optional monthly partnership to keep things running and teach your staff to use AI well.</p></div></div>
             <a class="tl-link" href="/about/">About Periwynk</a>
           </li>
         </ol>
+      </div>
+    </section>
+    <section class="section" id="faq">
+      <div class="wrap reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions about how we work</h2>
+        ${faqBlock([
+          { q: "What do we need to provide?", a: "You need to show us how the work runs today and where the week gets stuck. We start from the process, department, or team you choose." },
+          { q: "How is a change tested before daily use?", a: "We agree a clear test for when the change is done, and your team tries it on the real work before it becomes the daily habit." },
+        ])}
       </div>
     </section>
     ${ctaBand()}
@@ -829,6 +886,9 @@ for (const flow of workflows) {
     file: `${flow.slug}/index.html`,
     title: flow.title,
     description: flow.description,
+    lastmod: "2026-12-29",
+    faq: flow.faq,
+    intro: flow.lead,
     schema: [
       webpage(path, flow.title, flow.description),
       breadcrumb(path, [
@@ -837,6 +897,7 @@ for (const flow of workflows) {
         { name: flow.crumb, item: `${SITE.url}${path}` },
       ]),
       faqSchema(flow.faq, `${SITE.url}${path}#faq`),
+      serviceSchema(path, flow.crumb, flow.crumb, `${flow.lead} This page describes an example workflow, not a client case study.`),
     ],
     body: `
       <section class="page-hero">
@@ -872,6 +933,8 @@ for (const flow of workflows) {
           <h2>Done with you, in your voice</h2>
           <p>${flow.setup}</p>
           <p>We start with the way you already work. If something different would help, we explain why and talk it through with you before changing anything.</p>
+          <p>This example sits under <a class="text-link" href="/help/client-communication/">client communication and follow-up automation</a>.</p>
+          ${flow.slug === "quote-follow-up-automation" || flow.slug === "invoice-payment-follow-up" ? `<p>If the same customer details are typed into more than one place, see <a class="text-link" href="/help/data-between-systems/">moving data between systems</a>.</p>` : ""}
           <p><a class="text-link" href="/ai-assessment/">Want to know which process to start with? See the AI opportunity assessment.</a></p>
         </div>
       </section>
@@ -890,8 +953,10 @@ for (const flow of workflows) {
 pages.push({
   path: "/blog/",
   file: "blog/index.html",
-  title: "Notes from Periwynk | Blog",
-  description: "Notes from Periwynk on where the time goes in a business, and what helps.",
+  title: "AI Guides for Business Owners | Periwynk Blog",
+  description: "Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.",
+  lastmod: "2026-12-29",
+  robots: "noindex, follow",
   schema: [
     breadcrumb("/blog/", [
       { name: "Home", item: `${SITE.url}/` },
@@ -901,8 +966,8 @@ pages.push({
       "@type": "Blog",
       "@id": `${SITE.url}/blog/#blog`,
       url: `${SITE.url}/blog/`,
-      name: "Notes from Periwynk",
-      description: "Notes from Periwynk on where the time goes in a business, and what helps.",
+      name: "AI Guides for Business Owners",
+      description: "Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.",
       inLanguage: "en-US",
       publisher: { "@id": `${SITE.url}/#organization` },
       author: { "@id": `${SITE.url}/#ewetse` },
@@ -990,14 +1055,14 @@ pages.push({
   title: "Page not found | Periwynk",
   description: "This page could not be found. Go back to the Periwynk homepage.",
   robots: "noindex, follow",
-  canonical: `${SITE.url}/404.html`,
+  canonical: null,
   schema: [],
   body: `
     <section class="page-hero">
       <div class="wrap">
         <p class="eyebrow">Page not found</p>
         <h1>This page could not be found.</h1>
-        <p class="lede">The link may be old, or the page may have moved. You can go back to the <a class="text-link" href="/">homepage</a>, read <a class="text-link" href="/about/">about Periwynk</a>, or look at the <a class="text-link" href="/blog/">blog</a>.</p>
+        <p class="lede">The link may be old, or the page may have moved. You can go back to the <a class="text-link" href="/">homepage</a>, read about the <a class="text-link" href="/ai-assessment/">AI opportunity assessment</a>, or look at <a class="text-link" href="/examples/">example workflows</a>.</p>
         <div class="btn-row">${bookingBtn()}</div>
       </div>
     </section>

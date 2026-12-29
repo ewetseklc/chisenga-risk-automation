@@ -1,20 +1,20 @@
 @font-face {
   font-family: "Basique Pro";
-  src: url("/Fonts/Basique_2.woff") format("woff");
+  src: url("/Fonts/Basique_2.woff2") format("woff2"), url("/Fonts/Basique_2.woff") format("woff");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Basique Pro";
-  src: url("/Fonts/Basique_1.woff") format("woff");
+  src: url("/Fonts/Basique_1.woff2") format("woff2"), url("/Fonts/Basique_1.woff") format("woff");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Basique Pro";
-  src: url("/Fonts/Basique.woff") format("woff");
+  src: url("/Fonts/Basique.woff2") format("woff2"), url("/Fonts/Basique.woff") format("woff");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
@@ -488,6 +488,8 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
   border-color: var(--periwinkle);
 }
 .tl-title { font-size: 1.12rem; font-weight: 700; letter-spacing: -0.02em; color: var(--on-dark); }
+h2.tl-title { margin: 0; font-size: inherit; font-weight: inherit; letter-spacing: inherit; }
+h2.tl-title .tl-toggle { font-size: 1.12rem; font-weight: 700; letter-spacing: -0.02em; color: var(--on-dark); }
 .tl-chevron {
   width: 1.8rem;
   height: 1.8rem;
@@ -571,7 +573,9 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
 
 .problem-list { display: grid; gap: 1.4rem; }
 .problem-item { padding-bottom: 1.3rem; border-bottom: 1px solid var(--line); }
+.problem-item h2,
 .problem-item h3 { margin-bottom: 0.4rem; }
+.problem-item h2 { font-size: 1.15rem; letter-spacing: -0.02em; }
 .chip-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
 .chip {
   display: inline-flex;

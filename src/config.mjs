@@ -15,7 +15,11 @@ export const SITE = {
   founder: "Ewetse Chisenga",
   linkedin: "https://www.linkedin.com/company/periwynk",
   locale: "en_US",
-  ogImage: "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
+  description:
+    "Periwynk is an AI implementation partner and learning resource for business owners across the United States.",
+  ogImage: "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png",
+  ogImageWidth: 1200,
+  ogImageHeight: 630,
   ga: "G-YFLQ71NZKJ",
 };
 

@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>document.documentElement.classList.add("js");</script>
-  <title>Notes from Periwynk | Blog</title>
-  <meta name="description" content="Notes from Periwynk on where the time goes in a business, and what helps.">
+  <title>AI Guides for Business Owners | Periwynk Blog</title>
+  <meta name="description" content="Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.">
   <meta name="author" content="Ewetse Chisenga">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="https://periwynk.com/blog/">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -19,28 +19,36 @@
   <link rel="alternate" type="application/rss+xml" title="Periwynk blog" href="/blog/rss.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Periwynk">
-  <meta property="og:title" content="Notes from Periwynk | Blog">
-  <meta property="og:description" content="Notes from Periwynk on where the time goes in a business, and what helps.">
+  <meta property="og:title" content="AI Guides for Business Owners | Periwynk Blog">
+  <meta property="og:description" content="Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.">
   <meta property="og:url" content="https://periwynk.com/blog/">
-  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Periwynk flower mark and wordmark">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Notes from Periwynk | Blog">
-  <meta name="twitter:description" content="Notes from Periwynk on where the time goes in a business, and what helps.">
-  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta name="twitter:title" content="AI Guides for Business Owners | Periwynk Blog">
+  <meta name="twitter:description" content="Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.">
+  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png">
   <meta name="twitter:image:alt" content="The Periwynk flower mark and wordmark">
-  <link rel="preload" href="/Fonts/Basique.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="/Fonts/Basique_2.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/Fonts/Basique.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/Fonts/Basique_2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/brand/periwynk-mark-a.svg" as="image" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-YFLQ71NZKJ');
+    function loadAnalytics() {
+      var script = document.createElement('script');
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ';
+      script.async = true;
+      document.head.appendChild(script);
+    }
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, { timeout: 2500 });
+    else window.addEventListener('load', loadAnalytics);
   </script>
   <script type="application/ld+json">
 {
@@ -49,15 +57,23 @@
     {
       "@type": "Organization",
       "@id": "https://periwynk.com/#organization",
-      "name": "Periwynk LLC",
+      "name": "Periwynk",
+      "legalName": "Periwynk LLC",
       "url": "https://periwynk.com/",
       "logo": "https://periwynk.com/icon-512.png",
-      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png",
+      "description": "Periwynk is an AI implementation partner and learning resource for business owners across the United States.",
       "founder": {
         "@id": "https://periwynk.com/#ewetse"
       },
       "sameAs": [
         "https://www.linkedin.com/company/periwynk"
+      ],
+      "areaServed": "United States",
+      "knowsAbout": [
+        "AI implementation",
+        "AI opportunity assessment",
+        "workflow automation"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -77,38 +93,6 @@
       }
     },
     {
-      "@type": "ProfessionalService",
-      "@id": "https://periwynk.com/#business",
-      "name": "Periwynk LLC",
-      "url": "https://periwynk.com/",
-      "logo": "https://periwynk.com/icon-512.png",
-      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
-      "description": "AI consulting and implementation for businesses. We find where AI and automation fit, implement the changes with your team, and teach staff to use them well.",
-      "founder": {
-        "@id": "https://periwynk.com/#ewetse"
-      },
-      "areaServed": "United States",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "St. Louis",
-        "addressRegion": "MO",
-        "addressCountry": "US"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/periwynk"
-      ],
-      "serviceType": [
-        "AI consulting",
-        "AI opportunity assessment",
-        "AI implementation",
-        "Workflow automation",
-        "Team enablement"
-      ],
-      "parentOrganization": {
-        "@id": "https://periwynk.com/#organization"
-      }
-    },
-    {
       "@type": "WebSite",
       "@id": "https://periwynk.com/#website",
       "name": "Periwynk",
@@ -117,7 +101,7 @@
       "publisher": {
         "@id": "https://periwynk.com/#organization"
       },
-      "description": "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well."
+      "description": "Periwynk is an AI implementation partner and learning resource for business owners across the United States."
     },
     {
       "@type": "BreadcrumbList",
@@ -141,8 +125,8 @@
       "@type": "Blog",
       "@id": "https://periwynk.com/blog/#blog",
       "url": "https://periwynk.com/blog/",
-      "name": "Notes from Periwynk",
-      "description": "Notes from Periwynk on where the time goes in a business, and what helps.",
+      "name": "AI Guides for Business Owners",
+      "description": "Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.",
       "inLanguage": "en-US",
       "publisher": {
         "@id": "https://periwynk.com/#organization"
@@ -214,6 +198,10 @@
       </div>
       <p class="footer-links">
         <a href="/ai-assessment/">AI assessment</a>
+        <a href="/help/document-work/">Documents</a>
+        <a href="/help/client-communication/">Follow-up</a>
+        <a href="/help/data-between-systems/">Data handoff</a>
+        <a href="/help/internal-knowledge/">Internal answers</a>
         <a href="/examples/">Examples</a>
         <a href="/industries/">Industries</a>
         <a href="/about/">About</a>

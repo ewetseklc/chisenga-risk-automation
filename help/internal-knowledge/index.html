@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>document.documentElement.classList.add("js");</script>
-  <title>Internal knowledge | Periwynk</title>
-  <meta name="description" content="We help teams find answers in internal documents and procedures, without hunting through folders.">
+  <title>AI Search for Internal Documents | Periwynk</title>
+  <meta name="description" content="Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.">
   <meta name="author" content="Ewetse Chisenga">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://periwynk.com/help/internal-knowledge/">
@@ -19,28 +19,36 @@
   <link rel="alternate" type="application/rss+xml" title="Periwynk blog" href="/blog/rss.xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Periwynk">
-  <meta property="og:title" content="Internal knowledge | Periwynk">
-  <meta property="og:description" content="We help teams find answers in internal documents and procedures, without hunting through folders.">
+  <meta property="og:title" content="AI Search for Internal Documents | Periwynk">
+  <meta property="og:description" content="Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.">
   <meta property="og:url" content="https://periwynk.com/help/internal-knowledge/">
-  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta property="og:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="The Periwynk flower mark and wordmark">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Internal knowledge | Periwynk">
-  <meta name="twitter:description" content="We help teams find answers in internal documents and procedures, without hunting through folders.">
-  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png">
+  <meta name="twitter:title" content="AI Search for Internal Documents | Periwynk">
+  <meta name="twitter:description" content="Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.">
+  <meta name="twitter:image" content="https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png">
   <meta name="twitter:image:alt" content="The Periwynk flower mark and wordmark">
-  <link rel="preload" href="/Fonts/Basique.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="/Fonts/Basique_2.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/Fonts/Basique.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/Fonts/Basique_2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/brand/periwynk-mark-a.svg" as="image" type="image/svg+xml">
   <link rel="stylesheet" href="/styles.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-YFLQ71NZKJ');
+    function loadAnalytics() {
+      var script = document.createElement('script');
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-YFLQ71NZKJ';
+      script.async = true;
+      document.head.appendChild(script);
+    }
+    if ('requestIdleCallback' in window) requestIdleCallback(loadAnalytics, { timeout: 2500 });
+    else window.addEventListener('load', loadAnalytics);
   </script>
   <script type="application/ld+json">
 {
@@ -49,15 +57,23 @@
     {
       "@type": "Organization",
       "@id": "https://periwynk.com/#organization",
-      "name": "Periwynk LLC",
+      "name": "Periwynk",
+      "legalName": "Periwynk LLC",
       "url": "https://periwynk.com/",
       "logo": "https://periwynk.com/icon-512.png",
-      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
+      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200x630.png",
+      "description": "Periwynk is an AI implementation partner and learning resource for business owners across the United States.",
       "founder": {
         "@id": "https://periwynk.com/#ewetse"
       },
       "sameAs": [
         "https://www.linkedin.com/company/periwynk"
+      ],
+      "areaServed": "United States",
+      "knowsAbout": [
+        "AI implementation",
+        "AI opportunity assessment",
+        "workflow automation"
       ],
       "address": {
         "@type": "PostalAddress",
@@ -77,38 +93,6 @@
       }
     },
     {
-      "@type": "ProfessionalService",
-      "@id": "https://periwynk.com/#business",
-      "name": "Periwynk LLC",
-      "url": "https://periwynk.com/",
-      "logo": "https://periwynk.com/icon-512.png",
-      "image": "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
-      "description": "AI consulting and implementation for businesses. We find where AI and automation fit, implement the changes with your team, and teach staff to use them well.",
-      "founder": {
-        "@id": "https://periwynk.com/#ewetse"
-      },
-      "areaServed": "United States",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "St. Louis",
-        "addressRegion": "MO",
-        "addressCountry": "US"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/periwynk"
-      ],
-      "serviceType": [
-        "AI consulting",
-        "AI opportunity assessment",
-        "AI implementation",
-        "Workflow automation",
-        "Team enablement"
-      ],
-      "parentOrganization": {
-        "@id": "https://periwynk.com/#organization"
-      }
-    },
-    {
       "@type": "WebSite",
       "@id": "https://periwynk.com/#website",
       "name": "Periwynk",
@@ -117,21 +101,24 @@
       "publisher": {
         "@id": "https://periwynk.com/#organization"
       },
-      "description": "Periwynk helps businesses across industries find where AI fits, implement it with their teams, and teach staff to use it well."
+      "description": "Periwynk is an AI implementation partner and learning resource for business owners across the United States."
     },
     {
       "@type": "WebPage",
       "@id": "https://periwynk.com/help/internal-knowledge/#webpage",
       "url": "https://periwynk.com/help/internal-knowledge/",
-      "name": "Internal knowledge | Periwynk",
-      "description": "We help teams find answers in internal documents and procedures, without hunting through folders.",
+      "name": "AI Search for Internal Documents | Periwynk",
+      "description": "Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.",
       "isPartOf": {
         "@id": "https://periwynk.com/#website"
       },
       "about": {
-        "@id": "https://periwynk.com/#business"
+        "@id": "https://periwynk.com/#organization"
       },
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "breadcrumb": {
+        "@id": "https://periwynk.com/help/internal-knowledge/#breadcrumb"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -146,7 +133,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Internal knowledge",
+          "name": "AI Search for Internal Documents",
           "item": "https://periwynk.com/help/internal-knowledge/"
         }
       ]
@@ -176,10 +163,38 @@
           "name": "Where should we start?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With one team and the questions they answer most often."
+            "text": "Start with one team and the questions they answer most often."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I prepare company documents before using AI to search them?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with the current version of each procedure, set aside outdated copies, and name the person who keeps the files current."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I keep confidential documents out of AI search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leave confidential documents out of the first set. Start with materials staff are already allowed to read."
           }
         }
       ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://periwynk.com/help/internal-knowledge/#service",
+      "name": "AI Search for Internal Documents",
+      "serviceType": "AI Search for Internal Documents",
+      "description": "Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.",
+      "url": "https://periwynk.com/help/internal-knowledge/",
+      "provider": {
+        "@id": "https://periwynk.com/#organization"
+      },
+      "areaServed": "United States"
     }
   ]
 }
@@ -216,10 +231,10 @@
 
       <section class="page-hero">
         <div class="wrap">
-          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span> <a href="/#help">Where we help</a><span aria-hidden="true">/</span> <span aria-current="page">Internal knowledge</span></nav>
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span> <a href="/#help">Where we help</a><span aria-hidden="true">/</span> <span aria-current="page">AI Search for Internal Documents</span></nav>
           <p class="eyebrow">Where we help</p>
           <h1>Help finding answers in internal knowledge</h1>
-          <p class="lede">Staff lose time looking for the current procedure, the last version of a file, or the answer someone already wrote down. We help those answers become easier to find.</p>
+          <p class="lede">AI search for internal documents lets staff ask a question in plain language and find the relevant passage in company files and procedures. We start with one set of documents and name the person responsible for keeping them current.</p>
         </div>
       </section>
       <section class="section">
@@ -236,6 +251,9 @@
           <p class="eyebrow">What we build</p>
           <h2>What we put in place</h2>
           <ul class="plain-list"><li>A clearer home for the documents and procedures the team already uses</li><li>A way to search those materials and get to the relevant passage</li><li>A habit of keeping the source current, with a person owning the answer</li></ul>
+          <p>To start, we look at the current process and the files or messages it already uses. A person reviews exceptions and anything that needs judgment.</p>
+          <p>Not sure which process to start with? See what's included in an <a class="text-link" href="/ai-assessment/">AI opportunity assessment</a>.</p>
+          <p>Related work: <a class="text-link" href="/help/document-work/">document processing and intake</a> and <a class="text-link" href="/help/data-between-systems/">moving data between systems</a>.</p>
           
         </div>
       </section>
@@ -249,21 +267,21 @@
               <button class="tl-toggle" type="button" aria-expanded="true">
                 <span class="tl-num">01</span>
                 <span class="tl-title">Assessment</span>
-                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
               </button>
               <div class="tl-panel"><div><p>We look at one set of documents or procedures and how staff search today.</p></div></div>
             </li><li class="tl-item">
               <button class="tl-toggle" type="button" aria-expanded="false">
                 <span class="tl-num">02</span>
                 <span class="tl-title">Implementation</span>
-                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
               </button>
               <div class="tl-panel"><div><p>We set up the chosen change with the team that uses those materials.</p></div></div>
             </li><li class="tl-item">
               <button class="tl-toggle" type="button" aria-expanded="false">
                 <span class="tl-num">03</span>
                 <span class="tl-title">Partnership</span>
-                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
+                <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
               </button>
               <div class="tl-panel"><div><p>Optional ongoing help keeps the knowledge current and teaches staff how to use it.</p></div></div>
             </li>
@@ -284,7 +302,15 @@
     </details>
 <details>
       <summary>Where should we start?</summary>
-      <p>With one team and the questions they answer most often.</p>
+      <p>Start with one team and the questions they answer most often.</p>
+    </details>
+<details>
+      <summary>How do I prepare company documents before using AI to search them?</summary>
+      <p>Start with the current version of each procedure, set aside outdated copies, and name the person who keeps the files current.</p>
+    </details>
+<details>
+      <summary>How can I keep confidential documents out of AI search?</summary>
+      <p>Leave confidential documents out of the first set. Start with materials staff are already allowed to read.</p>
     </details></div>
         </div>
       </section>
@@ -307,6 +333,10 @@
       </div>
       <p class="footer-links">
         <a href="/ai-assessment/">AI assessment</a>
+        <a href="/help/document-work/">Documents</a>
+        <a href="/help/client-communication/">Follow-up</a>
+        <a href="/help/data-between-systems/">Data handoff</a>
+        <a href="/help/internal-knowledge/">Internal answers</a>
         <a href="/examples/">Examples</a>
         <a href="/industries/">Industries</a>
         <a href="/about/">About</a>

@@ -1,6 +1,6 @@
 # Periwynk
 
-> Periwynk LLC is an AI implementation partner and learning resource for business owners. We find where AI and automation fit, implement the changes with the team, and teach staff to use them well.
+> Periwynk is an AI implementation partner and learning resource for business owners across the United States.
 
 Periwynk is run by Ewetse Chisenga. The business is based in St. Louis, Missouri, and works with business owners across the United States. Work starts small, with one process, one department, or one team at a time.
 
@@ -23,23 +23,22 @@ Each step stands on its own. The first call is free and lasts 30 minutes.
 
 ## Pages
 
-- [Home](https://periwynk.com/)
-- [AI opportunity assessment](https://periwynk.com/ai-assessment/)
-- [Examples](https://periwynk.com/examples/)
-- [Document-heavy work](https://periwynk.com/help/document-work/)
-- [Client communication](https://periwynk.com/help/client-communication/)
-- [Data between systems](https://periwynk.com/help/data-between-systems/)
-- [Internal knowledge](https://periwynk.com/help/internal-knowledge/)
-- [Industries](https://periwynk.com/industries/)
-- [About](https://periwynk.com/about/)
-- [Approach](https://periwynk.com/approach/)
-- [Quote follow-up automation](https://periwynk.com/quote-follow-up-automation/)
-- [Missed-call text back](https://periwynk.com/missed-call-text-back/)
-- [Past-customer rebooking](https://periwynk.com/past-customer-rebooking/)
-- [Invoice payment follow-up](https://periwynk.com/invoice-payment-follow-up/)
-- [Blog](https://periwynk.com/blog/)
-- [Privacy](https://periwynk.com/privacy.html)
-- [Terms](https://periwynk.com/terms.html)
+- [AI Consulting and Implementation for Businesses | Periwynk](https://periwynk.com/): Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time.
+- [AI Opportunity Assessment for Businesses | Periwynk](https://periwynk.com/ai-assessment/): An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start.
+- [AI Document Processing and Intake Automation | Periwynk](https://periwynk.com/help/document-work/): Use AI to check intake forms, flag missing documents, and draft reports from records your business already keeps, with a person reviewing the work.
+- [Automate Client Communication and Follow-Up | Periwynk](https://periwynk.com/help/client-communication/): Set up faster replies to new inquiries and timely follow-ups, while your team handles the conversations that need a person.
+- [Stop Duplicate Data Entry Between Systems | Periwynk](https://periwynk.com/help/data-between-systems/): Automate moving customer and business data between the systems you already use, with clear rules and a person reviewing exceptions.
+- [AI Search for Internal Documents | Periwynk](https://periwynk.com/help/internal-knowledge/): Help your team find answers in company documents and procedures, starting with one set of files and the questions staff ask most often.
+- [AI and Workflow Automation Examples | Periwynk](https://periwynk.com/examples/): Walkthroughs of AI and workflow automation examples from Periwynk. These show how the systems work and are not client case studies.
+- [AI Automation for Different Industries | Periwynk](https://periwynk.com/industries/): Common AI and automation opportunities for insurance agencies, professional service firms, and service businesses, from client intake to follow-up.
+- [About Periwynk | Ewetse Chisenga](https://periwynk.com/about/): Periwynk is an AI implementation partner and learning resource for business owners. Meet Ewetse Chisenga and start with a free 30-minute call.
+- [How AI Implementation Works at Periwynk](https://periwynk.com/approach/): We start small, with one process, one department, or one team at a time. Assessment, implementation, and an optional ongoing partnership.
+- [Quote Follow-Up Automation, Set Up With You | Periwynk](https://periwynk.com/quote-follow-up-automation/): Every quote gets a polite check-in, and you can see which ones still need a call. We set this up with you.
+- [Missed-Call Text Back for Small Businesses | Periwynk](https://periwynk.com/missed-call-text-back/): A person hears from you quickly after a missed call or a new inquiry. We set this up with you.
+- [Past Customer Rebooking for Small Businesses | Periwynk](https://periwynk.com/past-customer-rebooking/): Previous customers hear from you when it is time for repeat work. We set up gentle, on-time reminders with you.
+- [Invoice Payment Follow-Up for Small Businesses | Periwynk](https://periwynk.com/invoice-payment-follow-up/): Unpaid invoices get a polite reminder on time. We set this up with you, and you stay in charge of any conversation that needs a person.
+- [Privacy](https://periwynk.com/privacy.html): How Periwynk LLC handles the information you share.
+- [Terms](https://periwynk.com/terms.html): Terms for working with Periwynk LLC.
 - [Book a free 30-minute call](https://cal.com/ewetse/intro)
 - [Periwynk on LinkedIn](https://www.linkedin.com/company/periwynk)
 
