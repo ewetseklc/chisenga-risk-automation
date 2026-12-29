@@ -208,7 +208,7 @@ ${json}
   <header class="site-header">
     <nav class="nav-shell wrap" aria-label="Primary">
       <a href="/" class="logo" aria-label="Periwynk home">
-        <img class="logo-mark" src="/assets/brand/periwynk-mark.svg" alt="" width="28" height="28">
+        <img class="logo-mark" src="/assets/brand/periwynk-mark-a.svg" alt="" width="28" height="28">
         <img class="logo-word" src="/assets/brand/periwynk-wordmark.svg" alt="Periwynk" width="92" height="18">
       </a>
       <ul class="nav-links">

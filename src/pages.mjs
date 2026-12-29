@@ -159,7 +159,7 @@ pages.push({
         </div>
         <div class="hero-mark" aria-hidden="true">
           <span class="hero-orbit"></span>
-          <img class="hero-flower" src="/assets/brand/periwynk-mark.svg" alt="" width="380" height="380">
+          <img class="hero-flower" src="/assets/brand/periwynk-mark-a.svg" alt="" width="380" height="380">
         </div>
       </div>
     </section>
@@ -193,7 +193,7 @@ pages.push({
               <span class="tl-chevron" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></span>
             </button>
             <div class="tl-panel"><div>
-              <p>A paid conversation and a written report. You get a short list of where AI and automation would pay off, what to leave alone, and where to start.</p>
+              <p>A focused session and a written report. You get a short list of where AI and automation would pay off, what to leave alone, and where to start.</p>
             </div></div>
             <a class="tl-link" href="/ai-assessment/">Learn about the assessment</a>
           </li>
@@ -253,9 +253,9 @@ pages.push({
   path: "/ai-assessment/",
   file: "ai-assessment/index.html",
   title: "AI Opportunity Assessment for Businesses | Periwynk",
-  description: "A paid AI assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start.",
+  description: "An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start.",
   schema: [
-    webpage("/ai-assessment/", "AI Opportunity Assessment for Businesses | Periwynk", "A paid AI assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start."),
+    webpage("/ai-assessment/", "AI Opportunity Assessment for Businesses | Periwynk", "An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start."),
     breadcrumb("/ai-assessment/", [
       { name: "Home", item: `${SITE.url}/` },
       { name: "AI assessment", item: `${SITE.url}/ai-assessment/` },
@@ -266,7 +266,7 @@ pages.push({
       name: "AI opportunity assessment",
       provider: { "@id": `${SITE.url}/#business` },
       areaServed: "United States",
-      description: "A paid AI assessment with a written report on where AI and automation would pay off, what to leave alone, and where to start.",
+      description: "An AI opportunity assessment with a written report on where AI and automation would pay off, what to leave alone, and where to start.",
     },
   ],
   body: `

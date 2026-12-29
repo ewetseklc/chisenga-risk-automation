@@ -54,7 +54,7 @@ We work across industries and are not tied to any one solution.
 
 ## How we work
 
-1. AI opportunity assessment: a paid session and a written report with a short list of where AI and automation would pay off, what to leave alone, and where to start.
+1. AI opportunity assessment: a focused session and a written report with a short list of where AI and automation would pay off, what to leave alone, and where to start.
 2. Implementation: we build and roll out the changes the owner chooses, with the team.
 3. Ongoing partnership and team enablement: an optional monthly partnership to keep things running and teach staff to use AI well.
 
@@ -110,7 +110,7 @@ We start small, with one process, one department, or one team at a time, and bui
 
 ## How we work
 
-1. AI opportunity assessment. A paid session and a written report with a short list of where AI and automation would pay off, what to leave alone, and where to start. Implementation is a separate project.
+1. AI opportunity assessment. A focused session and a written report with a short list of where AI and automation would pay off, what to leave alone, and where to start. Implementation is a separate project.
 2. Implementation. The owner chooses what to change. We build and roll it out with the team, starting with the systems already in use.
 3. Ongoing partnership and team enablement. An optional monthly partnership. We keep things running and teach staff to use AI well.
 

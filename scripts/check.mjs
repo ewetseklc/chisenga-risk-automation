@@ -8,8 +8,13 @@ const skip = new Set([".git", "node_modules", "src", "scripts", "Fonts"]);
 const banned = [
   "—",
   "not a sales pitch",
+  "not a pitch",
   "no pressure",
   "no hard sell",
+  "paid conversation",
+  "paid session",
+  "paid AI assessment",
+  "A paid ",
   "Less busywork",
   "Evan",
   "#3454b2",
