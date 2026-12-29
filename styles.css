@@ -42,6 +42,7 @@
   --violet: #5c4fd4;
   --periwinkle: #c8cfff;
   --button: #7692e4;
+  --link: #5477dd;
   --line: color-mix(in srgb, var(--ink) 14%, var(--cream));
   --line-strong: color-mix(in srgb, var(--ink) 28%, var(--cream));
   --glass: color-mix(in srgb, var(--cream) 68%, transparent);
@@ -311,7 +312,7 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
 .btn-block { width: 100%; }
 
 .text-link {
-  color: var(--violet);
+  color: var(--link);
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 0.18em;
@@ -432,7 +433,7 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
   display: inline-flex;
   margin-top: 1.25rem;
   font-weight: 700;
-  color: var(--violet);
+  color: var(--link);
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
@@ -558,7 +559,7 @@ h2.tl-title .tl-toggle { font-size: 1.12rem; font-weight: 700; letter-spacing: -
   font-size: 0.86rem;
   margin-bottom: 1.1rem;
 }
-.crumbs a { color: var(--violet); font-weight: 700; }
+.crumbs a { color: var(--link); font-weight: 700; }
 .page-hero h1 { max-width: 16ch; }
 .page-hero.post h1 { max-width: 22ch; }
 .stack { display: grid; gap: 1rem; }
@@ -644,7 +645,7 @@ h2.tl-title .tl-toggle { font-size: 1.12rem; font-weight: 700; letter-spacing: -
   padding: 1.15rem 0;
   border-bottom: 1px solid var(--line-strong);
 }
-.example-row:hover strong { color: var(--violet); }
+.example-row:hover strong { color: var(--link); }
 
 .estimator { display: grid; gap: 1.2rem; margin-top: 1.2rem; }
 .task {
@@ -724,7 +725,7 @@ h2.tl-title .tl-toggle { font-size: 1.12rem; font-weight: 700; letter-spacing: -
 }
 .footer-inner { display: grid; gap: 1.1rem; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 0.7rem 1.1rem; }
-.footer-links a:hover { color: var(--violet); }
+.footer-links a:hover { color: var(--link); }
 
 .sticky-cta {
   display: none;
