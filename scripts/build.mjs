@@ -3,7 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { pages } from "../src/pages.mjs";
 import { posts } from "../src/posts.mjs";
-import { renderPage, escapeHtml } from "../src/layout.mjs";
+import { renderPage, escapeHtml, faqSchema } from "../src/layout.mjs";
 import { SITE } from "../src/config.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -44,44 +44,61 @@ function redirectStub(to, label) {
 `;
 }
 
+function documentTitle(post) {
+  const base = post.seoTitle || post.title;
+  const withSuffix = `${base} | Periwynk`;
+  return withSuffix.length > 60 ? base : withSuffix;
+}
+
 function postPage(post) {
   const path = `/blog/${post.slug}/`;
   const published = post.datePublished;
   const modified = post.dateModified || published;
+  const image = post.image || SITE.ogImage;
+  const schema = [
+    {
+      "@type": "BlogPosting",
+      "@id": `${SITE.url}${path}#post`,
+      headline: post.title,
+      description: post.description,
+      image,
+      datePublished: published,
+      dateModified: modified,
+      author: {
+        "@type": "Person",
+        name: SITE.founder,
+        url: `${SITE.url}/about/`,
+      },
+      publisher: { "@id": `${SITE.url}/#organization` },
+      mainEntityOfPage: `${SITE.url}${path}`,
+      inLanguage: "en-US",
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${SITE.url}${path}#breadcrumb`,
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+        { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE.url}/blog/` },
+        { "@type": "ListItem", position: 3, name: post.title, item: `${SITE.url}${path}` },
+      ],
+    },
+  ];
+  if (post.faq && post.faq.length) {
+    schema.push(faqSchema(post.faq, `${SITE.url}${path}#faq`));
+  }
   return {
     path,
     file: `blog/${post.slug}/index.html`,
-    title: `${post.title} | Periwynk`,
+    title: documentTitle(post),
     description: post.description,
     lastmod: modified,
     ogType: "article",
-    ogImage: post.image || SITE.ogImage,
-    schema: [
-      {
-        "@type": "BlogPosting",
-        "@id": `${SITE.url}${path}#post`,
-        headline: post.title,
-        description: post.description,
-        image: post.image || SITE.ogImage,
-        datePublished: published,
-        dateModified: modified,
-        author: { "@id": `${SITE.url}/#ewetse` },
-        publisher: { "@id": `${SITE.url}/#organization` },
-        mainEntityOfPage: `${SITE.url}${path}`,
-        inLanguage: "en-US",
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${SITE.url}${path}#breadcrumb`,
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-          { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE.url}/blog/` },
-          { "@type": "ListItem", position: 3, name: post.title, item: `${SITE.url}${path}` },
-        ],
-      },
-    ],
+    ogImage: image,
+    ogImageWidth: post.image ? 1200 : SITE.ogImageWidth,
+    ogImageHeight: post.image ? 900 : SITE.ogImageHeight,
+    schema,
     body: `
-    <article class="page-hero">
+    <article class="page-hero post">
       <div class="wrap narrow">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <span aria-current="page">${escapeHtml(post.title)}</span></nav>
         <p class="eyebrow">Blog</p>
@@ -288,6 +305,8 @@ for (const file of staticFiles) {
 await cp(join(root, "Fonts"), join(dist, "Fonts"), { recursive: true });
 await cp(join(root, "assets/brand"), join(dist, "assets/brand"), { recursive: true });
 await cp(join(root, "assets/og"), join(dist, "assets/og"), { recursive: true });
+await cp(join(root, "assets/blog"), join(dist, "assets/blog"), { recursive: true });
+await cp(join(root, "assets/downloads"), join(dist, "assets/downloads"), { recursive: true });
 
 // Keep the repository root previewable while Pages still publishes from main.
 // The Actions workflow deploys dist/ only.

@@ -560,10 +560,36 @@ h2.tl-title .tl-toggle { font-size: 1.12rem; font-weight: 700; letter-spacing: -
 }
 .crumbs a { color: var(--violet); font-weight: 700; }
 .page-hero h1 { max-width: 16ch; }
+.page-hero.post h1 { max-width: 22ch; }
 .stack { display: grid; gap: 1rem; }
 .prose { display: grid; gap: 1rem; max-width: 68ch; }
 .prose h2 { margin-top: 1.2rem; }
-.prose ul, .plain-list { padding-left: 1.15rem; display: grid; gap: 0.45rem; }
+.prose h3 { margin-top: 0.4rem; }
+.prose ul, .prose ol, .plain-list { padding-left: 1.15rem; display: grid; gap: 0.45rem; }
+.prose blockquote {
+  border-left: 3px solid var(--periwinkle);
+  padding-left: 1rem;
+}
+.prose pre {
+  overflow-x: auto;
+  padding: 1rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+.prose img { width: 100%; height: auto; border-radius: 18px; }
+.table-wrap { overflow-x: auto; }
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.prose th, .prose td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.45rem 0.5rem;
+  text-align: left;
+  vertical-align: top;
+}
+.prose input[type="checkbox"] { margin-right: 0.35rem; }
 .notice {
   padding: 0.9rem 0;
   border-top: 1px solid var(--line-strong);

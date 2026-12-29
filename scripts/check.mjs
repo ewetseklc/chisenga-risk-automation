@@ -85,6 +85,7 @@ for (const file of files) {
 }
 
 const hrefs = new Set();
+const imageSrcs = new Set();
 for (const file of htmlFiles) {
   const text = await readFile(file, "utf8");
   const scripts = [...text.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
@@ -97,6 +98,12 @@ for (const file of htmlFiles) {
   }
   for (const match of text.matchAll(/href="(\/[^"]*)"/g)) {
     hrefs.add(match[1].split("#")[0].split("?")[0]);
+  }
+  for (const match of text.matchAll(/\s(?:src|srcset)="([^"]+)"/g)) {
+    for (const part of match[1].split(",")) {
+      const src = part.trim().split(/\s+/)[0];
+      if (src) imageSrcs.add(src);
+    }
   }
 }
 
@@ -118,8 +125,20 @@ for (const href of hrefs) {
   if (!found) errors.push(`Broken internal link: ${href}`);
 }
 
+for (const src of imageSrcs) {
+  let path = src;
+  if (path.startsWith("https://periwynk.com/")) path = path.slice("https://periwynk.com".length);
+  if (!path.startsWith("/")) continue;
+  const file = join(dist, path.split("#")[0].split("?")[0]);
+  try {
+    await stat(file);
+  } catch {
+    errors.push(`Missing image: ${src}`);
+  }
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-console.log(`Checked ${htmlFiles.length} HTML files and ${hrefs.size} internal links.`);
+console.log(`Checked ${htmlFiles.length} HTML files, ${hrefs.size} internal links and ${imageSrcs.size} images.`);
