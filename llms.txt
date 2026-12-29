@@ -37,10 +37,24 @@ Each step stands on its own. The first call is free and lasts 30 minutes.
 - [Missed-Call Text Back for Small Businesses | Periwynk](https://periwynk.com/missed-call-text-back/): A person hears from you quickly after a missed call or a new inquiry. We set this up with you.
 - [Past Customer Rebooking for Small Businesses | Periwynk](https://periwynk.com/past-customer-rebooking/): Previous customers hear from you when it is time for repeat work. We set up gentle, on-time reminders with you.
 - [Invoice Payment Follow-Up for Small Businesses | Periwynk](https://periwynk.com/invoice-payment-follow-up/): Unpaid invoices get a polite reminder on time. We set this up with you, and you stay in charge of any conversation that needs a person.
+- [AI Guides for Business Owners | Periwynk Blog](https://periwynk.com/blog/): Free, practical guides on using AI in a business, including how Periwynk uses it and step-by-step write-ups of systems built by its founder.
+- [Where Small Business Owners Lose Time Each Week | Periwynk](https://periwynk.com/blog/where-small-business-owners-lose-time/): Find where small business owners lose time with a one-week log that separates work, waiting and interruptions, then pick the first task to fix.
+- [Is My Small Business Ready for AI or Automation? | Periwynk](https://periwynk.com/blog/small-business-ready-for-ai-or-automation/): Use this checklist and trial plan to answer one question: is my small business ready for AI or automation? Start with a single process.
+- [What Should a Small Business Automate First? | Periwynk](https://periwynk.com/blog/what-small-business-should-automate-first/): What should a small business automate first? Use a four-signal scorecard to pick one task that's frequent, rule-based and safe to review.
+- [Small Business AI Implementation Cost: What Drives It](https://periwynk.com/blog/small-business-ai-implementation-cost/): See what drives small business AI implementation cost, what affects the timeline, and how to estimate whether one workflow is worth the expense.
+- [How to Choose an AI Consultant for Small Business | Periwynk](https://periwynk.com/blog/how-to-choose-an-ai-consultant-for-small-business/): How to choose an AI consultant for small business: when to hire help, what to look for, red flags to avoid, and a 7-question scorecard.
 - [Privacy](https://periwynk.com/privacy.html): How Periwynk LLC handles the information you share.
 - [Terms](https://periwynk.com/terms.html): Terms for working with Periwynk LLC.
 - [Book a free 30-minute call](https://cal.com/ewetse/intro)
 - [Periwynk on LinkedIn](https://www.linkedin.com/company/periwynk)
+
+## Blog posts
+
+- [Where small business owners lose time each week, and what to fix first](https://periwynk.com/blog/where-small-business-owners-lose-time/): Find where small business owners lose time with a one-week log that separates work, waiting and interruptions, then pick the first task to fix.
+- [Is my small business ready for AI or automation?](https://periwynk.com/blog/small-business-ready-for-ai-or-automation/): Use this checklist and trial plan to answer one question: is my small business ready for AI or automation? Start with a single process.
+- [What should a small business automate first?](https://periwynk.com/blog/what-small-business-should-automate-first/): What should a small business automate first? Use a four-signal scorecard to pick one task that's frequent, rule-based and safe to review.
+- [Small business AI implementation cost: how much should you budget?](https://periwynk.com/blog/small-business-ai-implementation-cost/): See what drives small business AI implementation cost, what affects the timeline, and how to estimate whether one workflow is worth the expense.
+- [How to choose an AI consultant for small business](https://periwynk.com/blog/how-to-choose-an-ai-consultant-for-small-business/): How to choose an AI consultant for small business: when to hire help, what to look for, red flags to avoid, and a 7-question scorecard.
 
 ## Contact
 
