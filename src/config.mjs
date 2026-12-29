@@ -15,7 +15,7 @@ export const SITE = {
   founder: "Ewetse Chisenga",
   linkedin: "https://www.linkedin.com/in/ewetsechisenga/",
   locale: "en_US",
-  ogImage: "https://periwynk.com/assets/og/periwynk-launch-violet-1200.png",
+  ogImage: "https://periwynk.com/assets/og/periwynk-launch-periwinkle-1200.png",
   ga: "G-YFLQ71NZKJ",
 };
 

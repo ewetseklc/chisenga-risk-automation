@@ -172,8 +172,12 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
   min-width: 0;
 }
 .logo-mark {
-  width: 1.7rem;
-  height: 1.7rem;
+  width: 1.28rem;
+  height: 1.28rem;
+  padding: 0.28rem;
+  border-radius: 50%;
+  background: var(--graphite);
+  box-sizing: content-box;
   transform-origin: 50% 50%;
   transition: transform 280ms var(--ease);
 }

@@ -23,17 +23,20 @@ await mkdir(join(root, "assets/brand"), { recursive: true });
 await mkdir(join(root, "assets/og"), { recursive: true });
 
 const logoA = await readFile(join(root, "assets/brand/periwynk-mark-a-blue.svg"), "utf8");
-const violetMark = recolorLogoA(logoA, "#5c4fd4");
 const periMark = recolorLogoA(logoA, "#c8cfff");
 
-await writeFile(join(root, "assets/brand/periwynk-mark-a.svg"), violetMark);
-await writeFile(join(root, "assets/brand/periwynk-mark.svg"), violetMark);
+await writeFile(join(root, "assets/brand/periwynk-mark-a.svg"), periMark);
+await writeFile(join(root, "assets/brand/periwynk-mark.svg"), periMark);
 await writeFile(join(root, "assets/brand/periwynk-mark-on-dark.svg"), periMark);
 
-const favicon = violetMark.replace(
-  "<path ",
-  `<style>.m{fill:#5c4fd4}@media (prefers-color-scheme: dark){.m{fill:#c8cfff}}</style><path class="m" `
-).replace(' fill="#5c4fd4"', "");
+// Favicon keeps the periwinkle fill and adds a thin graphite outline so the
+// mark stays visible on a light browser tab. The Logo A path is unchanged.
+const favicon = periMark
+  .replace(
+    "<path ",
+    `<style>.m{fill:#c8cfff;stroke:#1a1a1a;stroke-width:3.2;stroke-linejoin:round;paint-order:stroke fill}@media (prefers-color-scheme: dark){.m{fill:#c8cfff;stroke:#c8cfff}}</style><path class="m" `
+  )
+  .replace(' fill="#c8cfff"', "");
 await writeFile(join(root, "favicon.svg"), favicon);
 
 const wordmark = await readFile(join(root, "assets/brand/periwynk-wordmark-blue-on-cream.svg"), "utf8");
@@ -48,38 +51,41 @@ from io import BytesIO
 
 cream = (236, 231, 222, 255)
 mark = open("assets/brand/periwynk-mark-a.svg", "rb").read()
+favicon = open("favicon.svg", "rb").read()
 word = open("assets/brand/periwynk-wordmark.svg", "rb").read()
 
-def flower(size):
-    png = cairosvg.svg2png(bytestring=mark, output_width=size, output_height=size)
+def render(svg, size):
+    png = cairosvg.svg2png(bytestring=svg, output_width=size, output_height=size)
     return Image.open(BytesIO(png)).convert("RGBA")
 
-def icon(path, size, scale, background):
+def icon(path, size, scale, background, svg):
     canvas = Image.new("RGBA", (size, size), background)
     flower_size = max(1, int(round(size * scale)))
-    glyph = flower(flower_size)
+    glyph = render(svg, flower_size)
     offset = ((size - flower_size) // 2, (size - flower_size) // 2)
     canvas.paste(glyph, offset, glyph)
     canvas.save(path)
 
-# Tight crop, matching the original Logo A favicons so petal edges stay visible.
-icon("favicon-16.png", 16, 1.0, (0, 0, 0, 0))
-icon("favicon-32.png", 32, 1.0, (0, 0, 0, 0))
-icon("favicon.png", 48, 1.0, (0, 0, 0, 0))
-icon("apple-touch-icon.png", 180, 0.78, cream)
-icon("icon-192.png", 192, 0.88, (0, 0, 0, 0))
-icon("icon-512.png", 512, 0.88, (0, 0, 0, 0))
-icon("icon-maskable-512.png", 512, 0.62, cream)
+# Favicons use the outlined periwinkle mark. Other icons keep fill-only Logo A.
+icon("favicon-16.png", 16, 1.0, (0, 0, 0, 0), favicon)
+icon("favicon-32.png", 32, 1.0, (0, 0, 0, 0), favicon)
+icon("favicon.png", 48, 1.0, (0, 0, 0, 0), favicon)
+icon("apple-touch-icon.png", 180, 0.78, cream, mark)
+icon("icon-192.png", 192, 0.88, (0, 0, 0, 0), mark)
+icon("icon-512.png", 512, 0.88, (0, 0, 0, 0), mark)
+icon("icon-maskable-512.png", 512, 0.62, cream, mark)
 
 imgs = [Image.open(p).convert("RGBA") for p in ["favicon-16.png", "favicon-32.png", "favicon.png"]]
 imgs[-1].save("favicon.ico", sizes=[(16,16),(32,32),(48,48)])
 
 og = Image.new("RGBA", (1200, 1200), cream)
-glyph = flower(420)
+glyph = render(mark, 420)
 og.paste(glyph, ((1200-420)//2, 250), glyph)
 word_png = Image.open(BytesIO(cairosvg.svg2png(bytestring=word, output_width=520))).convert("RGBA")
 og.paste(word_png, ((1200-word_png.width)//2, 740), word_png)
-og.convert("RGB").save("assets/og/periwynk-launch-violet-1200.png", quality=92)
-print("Brand assets written from Logo A.")
+rgb = og.convert("RGB")
+rgb.save("assets/og/periwynk-launch-periwinkle-1200.png", quality=92)
+rgb.save("assets/og/periwynk-launch-violet-1200.png", quality=92)
+print("Brand assets written from Logo A in periwinkle.")
 `,
 ]);
