@@ -93,7 +93,14 @@ function orgGraph() {
       image: SITE.ogImage,
       description: SITE.description,
       founder: { "@id": `${SITE.url}/#ewetse` },
-      sameAs: [SITE.linkedin],
+      sameAs: [
+        SITE.linkedin,
+        "https://techbehemoths.com/company/periwynk",
+        "https://clutch.co/profile/periwynk",
+        "https://www.crunchbase.com/organization/periwynk",
+        "https://www.goodfirms.co/company/periwynk",
+        "https://www.sortlist.com/agency/periwynk",
+      ],
       areaServed: "United States",
       knowsAbout: ["AI implementation", "AI opportunity assessment", "workflow automation"],
       address: {

@@ -32,3 +32,34 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow after deployment
+        # The initial deployment is submitted manually after the live key file is verified.
+        if: ${{ steps.deployment.outcome == 'success' && !contains(github.event.head_commit.added, '022bfe9b3aefbc409b4186663eaa04d4.txt') }}
+        continue-on-error: true
+        timeout-minutes: 2
+        run: |
+          python3 <<'PY' || echo "::warning::IndexNow notification failed; deployment remains successful."
+          import json
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          key = "022bfe9b3aefbc409b4186663eaa04d4"
+          ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [x.text.strip() for x in ET.parse("dist/sitemap.xml").findall("s:url/s:loc", ns)]
+          if not urls:
+              raise SystemExit("No sitemap URLs found")
+          data = json.dumps({
+              "host": "periwynk.com",
+              "key": key,
+              "keyLocation": "https://periwynk.com/" + key + ".txt",
+              "urlList": urls,
+          }).encode()
+          req = urllib.request.Request(
+              "https://api.indexnow.org/IndexNow",
+              data=data,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=30) as response:
+              print(f"IndexNow: submitted {len(urls)} URLs, HTTP {response.status}")
+          PY

@@ -152,12 +152,12 @@ export const pages = [];
 pages.push({
   path: "/",
   file: "index.html",
-  title: "AI Consulting and Implementation for Businesses | Periwynk",
+  title: "Periwynk | AI Consulting and Implementation for Businesses",
   description:
     "Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time.",
   lastmod: "2026-12-29",
   schema: [
-    webpage("/", "AI Consulting and Implementation for Businesses | Periwynk", "Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time."),
+    webpage("/", "Periwynk | AI Consulting and Implementation for Businesses", "Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time."),
     faqSchema(HOME_FAQ, `${SITE.url}/#faq`),
   ],
   body: `
@@ -166,7 +166,7 @@ pages.push({
         <div class="hero-copy">
           <p class="eyebrow">AI implementation partner</p>
           <h1>AI consulting and implementation for your business</h1>
-          <p class="lede">Periwynk is an AI implementation partner and learning resource for business owners. We find where AI and automation fit your business, implement the changes with you, and teach your team to use them.</p>
+          <p class="lede">Periwynk is an AI implementation partner and learning resource for business owners. At Periwynk, we find where AI and automation fit your business, implement the changes with you, and teach your team to use them.</p>
           <div class="btn-row">
             ${bookingBtn()}
             <a class="btn btn-glass" href="#services">See how we work</a>

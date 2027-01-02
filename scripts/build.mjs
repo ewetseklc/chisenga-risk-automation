@@ -287,6 +287,7 @@ for (const [file, to, label] of redirects) {
 const staticFiles = [
   "CNAME",
   "robots.txt",
+  "022bfe9b3aefbc409b4186663eaa04d4.txt",
   "site.webmanifest",
   ".nojekyll",
   "favicon.ico",

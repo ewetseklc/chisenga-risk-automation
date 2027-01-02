@@ -5,7 +5,7 @@ Website for **Periwynk LLC**, run by Ewetse Chisenga. Periwynk is an AI implemen
 ## How the site works
 
 - Source lives in `src/`. `npm run build` writes the public site to `dist/` and refreshes the matching public files at the repo root.
-- GitHub Pages should publish `dist/` through the Pages Actions workflow. `CNAME` points at `periwynk.com`.
+- GitHub Pages should publish `dist/` through the Pages Actions workflow. `CNAME` points at [`periwynk.com`](https://periwynk.com/).
 - Booking URL lives in one place: `src/config.mjs`.
 - Public copy currently uses "we". `VOICE` in `src/config.mjs` records that choice. Switching to "I" means updating the copy in `src/pages.mjs` and rebuilding.
 

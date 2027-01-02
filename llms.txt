@@ -23,7 +23,7 @@ Each step stands on its own. The first call is free and lasts 30 minutes.
 
 ## Pages
 
-- [AI Consulting and Implementation for Businesses | Periwynk](https://periwynk.com/): Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time.
+- [Periwynk | AI Consulting and Implementation for Businesses](https://periwynk.com/): Periwynk is an AI implementation partner and learning resource for business owners nationwide, starting with one process at a time.
 - [AI Opportunity Assessment for Businesses | Periwynk](https://periwynk.com/ai-assessment/): An AI opportunity assessment that gives you a short list of where AI and automation would pay off, what to leave alone, and where to start.
 - [AI Document Processing and Intake Automation | Periwynk](https://periwynk.com/help/document-work/): Use AI to check intake forms, flag missing documents, and draft reports from records your business already keeps, with a person reviewing the work.
 - [Automate Client Communication and Follow-Up | Periwynk](https://periwynk.com/help/client-communication/): Set up faster replies to new inquiries and timely follow-ups, while your team handles the conversations that need a person.
